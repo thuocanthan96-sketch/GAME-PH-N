@@ -3041,10 +3041,10 @@
           image: SCENE_MEDIA.case3,
           photoCaption: "BIỆT THỰ SƯƠNG MÙ · SỐ 14 HÙNG VƯƠNG (ĐỒI THÔNG), P.10, TP. ĐÀ LẠT — Thư phòng tầng 2 khóa điện từ tự chốt, bản di chúc mới bị xé mất Trang 4 trong đêm giỗ gia tộc 04/12/2026.",
           dateline: "SÁNG THỨ BẢY 05/12/2026 · 08:30 · CÔNG AN TP. ĐÀ LẠT — LÂM ĐỒNG",
-          lead: "Sáng 05/12/2026 lúc 06:45, quản gia dùng thẻ Master mở thư phòng tầng 2 Biệt thự Sương Mù thì phát hiện ông Hoàng Thế Vinh (Chủ tịch HĐQT Tập đoàn Thông Xanh) tử vong ngay bên bàn làm việc do chấn thương sọ não cấp tính.",
-          body: "Trước đó trong bữa cơm giỗ gia tộc đêm 04/12, nạn nhân tuyên bố đã nắm Báo cáo kiểm toán KT-261203/TX về khoản nâng khống 8,5 tỷ đồng và sẽ lập lại di chúc mới ngay trong đêm. Nhật ký khóa thông minh HUB_T2 không ghi nhận lượt mở cửa nào sau 21:02 — nhưng camera hành lang CAM-02 lại tắt và khởi động lại đúng 2 lần. Thượng úy hãy đối chiếu từng trang hồ sơ để phá giải phòng kín Smart Home và lật tẩy ngoại phạm 300 km.",
+          lead: "Sáng 05/12/2026 lúc 06:45, quản gia dùng thẻ Master mở thư phòng tầng 2 Biệt thự Sương Mù thì phát hiện ông Hoàng Thế Vinh (68 tuổi, Chủ tịch HĐQT Tập đoàn Thông Xanh) tử vong ngay bên bàn làm việc do chấn thương sọ não cấp tính.",
+          body: "Trước đó trong bữa cơm giỗ gia tộc đêm 04/12, nạn nhân tuyên bố đã nắm Báo cáo kiểm toán KT-261203/TX về khoản nâng khống 8,5 tỷ đồng và sẽ lập lại di chúc mới ngay trong đêm. Nhật ký khóa thông minh HUB_T2 không ghi nhận lượt mở cửa nào sau 21:02 — nhưng camera hành lang CAM-02 lại ngắt tín hiệu và khởi động lại đúng 2 lần (22:54:05 – 22:55:35 và 23:07:30 – 23:09:00). Thượng úy Thái Minh Đạt hãy đối chiếu từng trang hồ sơ để phá giải phòng kín Smart Home và lật tẩy ngoại phạm 300 km.",
           facts: [
-            { label: "Nạn nhân", value: "Hoàng Thế Vinh · Chủ tịch HĐQT Tập đoàn Thông Xanh" },
+            { label: "Nạn nhân", value: "Hoàng Thế Vinh (68t, SN 1958) · Chủ tịch Tập đoàn Thông Xanh" },
             { label: "Hiện trường", value: "Thư phòng tầng 2 (khóa Smart Home HUB_T2) · Di chúc mất Trang 4" },
             { label: "Cảnh báo đặc án", value: "Phòng kín Smart Home + Ngoại phạm công nghệ 300 km" }
           ]
@@ -3054,167 +3054,170 @@
         officerAvatarImg: null,
         closedBannerTitle: "BỊ CAN HOÀNG BẢO NGỌC ĐÃ NHẬN TỘI — HỒ SƠ 26/1205-ĐL ĐÃ LƯU TRỮ",
         stage2Question: "AI LÀ HUNG THỦ ĐÃ SÁT HẠI CHỦ TỊCH HOÀNG THẾ VINH TRONG THƯ PHÒNG TẦNG 2?",
-        stage2Hint: "Manh mối (-100 điểm): Đối chiếu dấu gót bốt da nữ cỡ 37 [DL_S1], cơ chế SYSTEM_REBOOT của HUB_T2 [DL_L1], Log khóa căn hộ Q2 lúc 00:15 vs 06:04 [DL_L1], hóa đơn Contactless 23:08 [DL_F1] và quan hệ với Công ty Ánh Dương [DL_F2], [DL_F3].",
-        stage2WrongTrap: {
-          suspectId: "kien",
-          message: "Chọn sai hung thủ (Hoàng Trung Kiên)! Bị trừ 250 điểm. Dù Kiên nợ 3,2 tỷ và làm rơi bật lửa Zippo trước cửa thư phòng lúc 22:38, hãy kiểm tra kỹ chứng cứ ngoại phạm trong [DL_C2]: Cuộc gọi Video Zalo kéo dài 43 phút (22:45–23:28) có rõ đồng hồ tường 23:04 phía sau!"
+        stage2Hint: "Manh mối (-100 điểm): Đối chiếu chủ sở hữu Công ty TNHH Nội thất Ánh Dương ([DL_F2] + [DL_F3]), cơ chế UPS 2000VA & lệnh SYSTEM_REBOOT của HUB_T2 ([DL_L1]), và nghịch lý hai lần mở cửa từ BÊN NGOÀI trên nhật ký căn hộ Quận 2 ([DL_L1]).",
+        stage2WrongTrap: null,
+        stage2WrongMessages: {
+          kien: "Chọn sai nghi phạm (Hoàng Trung Kiên)! Bị trừ 250 điểm. Dù Kiên nợ 3,2 tỷ và rơi bật lửa Zippo lúc 22:38, hãy kiểm tra ảnh Video Call Zalo 43 phút 17 giây [DL_C2] có đồng hồ tường 23:04 phía sau. Gợi ý: Hãy đối chiếu chủ sở hữu Công ty Nội thất Ánh Dương ([DL_F2] + [DL_F3]) và nghịch lý hai lần mở cửa từ BÊN NGOÀI trên nhật ký căn hộ Quận 2 ([DL_L1]).",
+          hang: "Chọn sai nghi phạm (Đỗ Thanh Hằng)! Bị trừ 250 điểm. Pháp y [DL_S2] xác nhận không có độc chất, bà Hằng chỉ đi dép bông đế phẳng cỡ 36 [DL_S4b] và đồng hồ Garmin [DL_C2] ghi nhận ngủ sâu liên tục 0 bước chân. Gợi ý: Hãy đối chiếu chủ sở hữu Công ty Nội thất Ánh Dương ([DL_F2] + [DL_F3]) và nghịch lý hai lần mở cửa từ BÊN NGOÀI trên nhật ký căn hộ Quận 2 ([DL_L1]).",
+          quocanh: "Chọn sai nghi phạm (Hoàng Quốc Anh)! Bị trừ 250 điểm. Camera CAM-04 nhà khách sân vườn [DL_L2] ghi hình rõ Hoàng Quốc Anh và Nguyễn Trọng Nghĩa ngồi uống trà bàn việc liên tục suốt khung giờ 22:35 – 23:35. Gợi ý: Hãy đối chiếu chủ sở hữu Công ty Nội thất Ánh Dương ([DL_F2] + [DL_F3]) và nghịch lý hai lần mở cửa từ BÊN NGOÀI trên nhật ký căn hộ Quận 2 ([DL_L1]).",
+          nghia: "Chọn sai nghi phạm (Nguyễn Trọng Nghĩa)! Bị trừ 250 điểm. Camera CAM-04 nhà khách sân vườn [DL_L2] ghi hình rõ Nguyễn Trọng Nghĩa và Hoàng Quốc Anh ngồi uống trà bàn việc liên tục suốt khung giờ 22:35 – 23:35. Gợi ý: Hãy đối chiếu chủ sở hữu Công ty Nội thất Ánh Dương ([DL_F2] + [DL_F3]) và nghịch lý hai lần mở cửa từ BÊN NGOÀI trên nhật ký căn hộ Quận 2 ([DL_L1])."
         },
-        confrontTarget: { id: "ngoc", name: "HOÀNG BẢO NGỌC", role: "KIẾN TRÚC SƯ TRƯỞNG", avatarImg: "./DL_P1_Ngoc.webp" },
+        confrontTarget: { id: "ngoc", name: "HOÀNG BẢO NGỌC", role: "CON GÁI THỨ HAI · KTS TRƯỞNG", avatarImg: "./DL_P1_Ngoc.webp" },
         updateToasts: {
-          1: "Đã nhận Tập 04 (Tài chính, IT & Ngoại phạm) và Tập 05 (Smart Home & Camera Sân vườn)!",
-          2: "Đã nhận Tập 06 & Tập 07 (Lời khai Đối chất Vòng 2: Quốc Anh, Nghĩa, Ngọc & Thư)!"
+          1: "Đã nhận Tập 04 (Giao dịch, Kiểm toán & IT) và Tập 05 (Smart Home & Xác minh Ngoại phạm)!",
+          2: "Đã nhận Tập 06 & Tập 07 (Xác minh VA-219, Đèo Mimosa, Nhật ký Router & AutoSave Di chúc)!"
         },
-        verdictSummaryHtml: `Trước hệ thống chứng cứ kỹ thuật số, tài chính và lời khai đối chất không thể chối cãi, bị can <strong>Hoàng Bảo Ngọc</strong> (Kiến trúc sư trưởng — con gái nạn nhân) đã cúi đầu nhận tội. Nhằm che giấu khoản nâng khống <strong>8,5 tỷ đồng</strong> tuồn qua <strong>Công ty TNHH Nội thất Ánh Dương</strong> do trợ lý riêng <strong>Trần Minh Thư</strong> đứng tên [DL_F2][DL_F3], Ngọc đã dựng màn kịch ngoại phạm 300 km: rời cổng biệt thự lúc 20:45 để xuất hiện trên camera [DL_S3], nhờ trợ lý Thư cầm thẻ Mastercard quẹt không tiếp xúc (Contactless) tại Circle K Tân Sơn Nhất lúc 23:08 [DL_F1][DL_N4] và mở khóa căn hộ Quận 2 lúc 00:15 bằng mã PIN dự phòng [DL_L1]. Thực chất, Ngọc gạt sẵn chốt cửa ban công hông sau tầng 1, lẻn từ rừng thông quay lại (để lại 2 dấu gót bốt da đế vuông nữ cỡ 37 dính đất ẩm và lá thông [DL_S1]), gửi lệnh <strong>SYSTEM_REBOOT</strong> từ tài khoản Admin để ngắt <code>CAM-02</code> đúng 90 giây và kích hoạt chế độ Fail-Safe PCCC tự nhả chốt cửa không ghi nhật ký [DL_L1][DL_S3], ra tay sát hại ông Vinh bằng chặn giấy đồng quanh 23:02 rồi lái xe xuyên đêm về căn hộ Quận 2 lúc 06:04 sáng 05/12.`,
+        verdictSummaryHtml: `Trước hệ thống chứng cứ hàng không, hành trình, pháp y số và bản phục hồi di chúc không thể chối cãi, bị can <strong>Hoàng Bảo Ngọc</strong> (SN 1991 — Con gái thứ hai, Kiến trúc sư trưởng) đã cúi đầu nhận tội. Nhằm che giấu khoản nâng khống <strong>8,5 tỷ đồng</strong> tuồn qua công ty sân sau <strong>Công ty TNHH Nội thất Ánh Dương</strong> do trợ lý riêng <strong>Trần Minh Thư</strong> đứng tên [DL_F2][DL_F3] và ngăn ông Vinh tước sạch 30% cổ phần trong Trang 4 di chúc [DL_N4], Ngọc đã dựng màn kịch ngoại phạm 300 km: rời cổng biệt thự lúc 20:45 trên chiếc Volvo XC60 <code>51K-719.05</code>, qua Trạm ETC Định An lúc 21:12 rồi giao điện thoại, thẻ Mastercard <code>****4910</code> và mã PIN căn hộ Quận 2 cho trợ lý Trần Minh Thư (ghế 14B) bay hộ trong khi ghế 14A của Ngọc là <code>NO-SHOW</code> [DL_N1]. Thực chất, Ngọc vòng xe ngược lại Đà Lạt qua <strong>đèo Mimosa (QL20 cũ)</strong> né trạm ETC Định An [DL_N2], lẻn vào từ rừng thông qua cửa ban công hông sau tầng 1 (để lại 2 dấu gót bốt da đế vuông nữ cỡ 37 dính đất ẩm và lá thông [DL_S1]), dùng iPad Pro (<code>MAC A4:83:E7:2B:91:0C</code> [DL_F3]) gửi đúng 2 lệnh <strong>SYSTEM_REBOOT</strong> tới <code>HUB_T2</code> lúc <code>22:54:05</code> và <code>23:07:30</code> để ngắt <code>CAM-02</code> và nhả chốt cửa Fail-Safe 90 giây không ghi log [DL_L1][DL_N3], sát hại nạn nhân quanh 23:02, xé đốt Trang 4 di chúc rồi lái xe xuyên đêm qua Petrolimex Đạ Huoai (02:38) và ETC Dầu Giây (04:52) về mở khóa căn hộ Quận 2 bằng Vân tay #01 lúc 06:04:12 sáng 05/12.`,
         stageMeta: {
-          1: { title: "PHÁ GIẢI PHÒNG KÍN, DẤU VẾT RỪNG THÔNG & LỜI KHAI VÒNG 1", date: "05/12 · 08:30", cta: "GỬI KẾT QUẢ" },
+          1: { title: "PHÁ GIẢI PHÒNG KÍN, DẤU VẾT RỪNG THÔNG & SÀNG LỌC VÒNG 1", date: "05/12 · 08:30", cta: "GỬI KẾT QUẢ" },
           2: { title: "LẬT TẨY NGOẠI PHẠM 300 KM & KHOANH VÙNG HUNG THỦ", date: "05/12 · 15:00", cta: "GỬI KẾT QUẢ" },
           3: { title: "ĐỐI CHẤT HOÀNG BẢO NGỌC: BẺ GÃY 4 LỜI KHAI NGỤY BIỆN", date: "06/12 · 09:00", cta: "ĐỐI CHẤT HOÀNG BẢO NGỌC" }
         },
         boardCharacters: [
-          { id: "vinh",    name: "Hoàng Thế Vinh",     age: "62 tuổi", role: "Chủ tịch Tập đoàn",     isVictim: true,  avatarImg: "./DL_P0_Vinh.webp",    bio: "Chủ tịch HĐQT Tập đoàn BĐS & Nghỉ dưỡng Thông Xanh. Tử vong trong thư phòng tầng 2 đêm 04/12/2026 quanh 23:02 sau khi tuyên bố nắm hồ sơ kiểm toán 8,5 tỷ và sửa di chúc.", defaultPos: { x: 40,   y: 30 } },
-          { id: "ngoc",    name: "Hoàng Bảo Ngọc",     age: "34 tuổi", role: "Kiến trúc sư trưởng",   isVictim: false, avatarImg: "./DL_P1_Ngoc.webp",    bio: "Con gái nạn nhân, KTS Trưởng khối Thiết kế. Khai rời biệt thự lúc 20:45 để bay chuyến VA-219 về TP.HCM, quẹt thẻ Circle K Tân Sơn Nhất lúc 23:08.", defaultPos: { x: 202,  y: 36 } },
-          { id: "kien",    name: "Hoàng Trung Kiên",   age: "27 tuổi", role: "Con trai út",           isVictim: false, avatarImg: "./DL_P2_Kien.webp",    bio: "Con trai út nạn nhân, đang bị thúc ép khoản nợ 3,2 tỷ đồng. Gõ cửa thư phòng lúc 22:38 và làm rơi bật lửa Zippo gần cửa, tay có vết tro đốt vàng mã.", defaultPos: { x: 364,  y: 26 } },
-          { id: "quocanh", name: "Hoàng Quốc Anh",     age: "41 tuổi", role: "Giám đốc Tài chính",    isVictim: false, avatarImg: "./DL_P3_QuocAnh.webp", bio: "Giám đốc Tài chính Tập đoàn Thông Xanh. Khai ở yên trong phòng riêng đêm 04/12 nhưng lúng túng khi bị hỏi về khung giờ 22:35 – 23:35.", defaultPos: { x: 526,  y: 34 } },
-          { id: "hang",    name: "Đỗ Thanh Hằng",      age: "48 tuổi", role: "Vợ kế nạn nhân",        isVictim: false, avatarImg: "./DL_P4_Hang.webp",    bio: "Vợ kế của ông Hoàng Thế Vinh. Tên bà xuất hiện trên mẩu giấy di chúc cháy dở trong lò sưởi thư phòng; khai đi ngủ sớm từ 21:30 và đeo đồng hồ Garmin.", defaultPos: { x: 688,  y: 28 } },
-          { id: "nghia",   name: "Nguyễn Trọng Nghĩa", age: "46 tuổi", role: "Trưởng ban Pháp chế",   isVictim: false, avatarImg: "./DL_P5_Nghia.webp",   bio: "Trưởng ban Pháp chế Tập đoàn, người trực tiếp nắm quy trình lập di chúc. Cũng lúng túng tương tự Hoàng Quốc Anh khi được hỏi về khung giờ 22:35 – 23:35.", defaultPos: { x: 850,  y: 36 } },
-          { id: "thu",     name: "Trần Minh Thư",      age: "28 tuổi", role: "Trợ lý TK / GĐ Ánh Dương", isVictim: false, avatarImg: "./DL_P6_Thu.webp",   bio: "Trợ lý thiết kế riêng của Hoàng Bảo Ngọc, đồng thời đứng tên Giám đốc Công ty TNHH Nội thất Ánh Dương — đơn vị liên quan khoản nâng khống 8,5 tỷ đồng.", defaultPos: { x: 1012, y: 28 } }
+          { id: "vinh",    name: "Hoàng Thế Vinh",     age: "68 tuổi (SN 1958)", role: "Chủ tịch Tập đoàn Thông Xanh",     isVictim: true,  avatarImg: "./DL_P0_Vinh.webp",    bio: "Chủ tịch HĐQT Tập đoàn Thông Xanh (SN 1958). Tử vong trong thư phòng tầng 2 đêm 04/12/2026 quanh 23:02 sau khi tuyên bố nắm báo cáo kiểm toán 8,5 tỷ và soạn Trang 4 di chúc mới.", defaultPos: { x: 40,   y: 30 } },
+          { id: "ngoc",    name: "Hoàng Bảo Ngọc",     age: "35 tuổi (SN 1991)", role: "Con gái thứ hai · KTS Trưởng",     isVictim: false, avatarImg: "./DL_P1_Ngoc.webp",    bio: "Con gái thứ hai của nạn nhân, Kiến trúc sư trưởng (SN 1991). Khai rời biệt thự lúc 20:45 đi xe Volvo XC60 51K-719.05 ra sân bay Liên Khương để bay chuyến VA-219 (22:05 – 22:55) về TP.HCM.", defaultPos: { x: 202,  y: 36 } },
+          { id: "kien",    name: "Hoàng Trung Kiên",   age: "28 tuổi (SN 1998)", role: "Con trai út · Đầu tư tiền số",     isVictim: false, avatarImg: "./DL_P2_Kien.webp",    bio: "Con trai út của nạn nhân (SN 1998), đầu tư tiền số thua lỗ nợ 3,2 tỷ đồng. Gõ cửa thư phòng lúc 22:38 và làm rơi bật lửa Zippo gần cửa; khai gọi video bạn gái từ 22:45 đến 23:28.", defaultPos: { x: 364,  y: 26 } },
+          { id: "quocanh", name: "Hoàng Quốc Anh",     age: "39 tuổi (SN 1987)", role: "Con trai cả · Giám đốc Tài chính", isVictim: false, avatarImg: "./DL_P3_QuocAnh.webp", bio: "Con trai cả của nạn nhân, Giám đốc Tài chính Tập đoàn Thông Xanh (SN 1987). Khai ở yên trong phòng riêng đêm 04/12 nhưng lúng túng khi bị hỏi về khung giờ 22:35 – 23:35.", defaultPos: { x: 526,  y: 34 } },
+          { id: "hang",    name: "Đỗ Thanh Hằng",      age: "46 tuổi (SN 1980)", role: "Vợ kế của nạn nhân",               isVictim: false, avatarImg: "./DL_P4_Hang.webp",    bio: "Vợ kế của ông Hoàng Thế Vinh (SN 1980). Tên bà xuất hiện trên mẩu giấy di chúc cháy dở trong lò sưởi; chỉ đi dép bông đế phẳng cỡ 36, khai ngủ sớm từ 21:30 và đeo đồng hồ Garmin.", defaultPos: { x: 688,  y: 28 } },
+          { id: "nghia",   name: "Nguyễn Trọng Nghĩa", age: "41 tuổi (SN 1985)", role: "Cháu ruột · Trưởng ban Pháp chế",  isVictim: false, avatarImg: "./DL_P5_Nghia.webp",   bio: "Cháu ruột nạn nhân, Trưởng ban Pháp chế Tập đoàn (SN 1985). Tỏ ra lúng túng tương tự Hoàng Quốc Anh khi được hỏi chi tiết về khung giờ 22:35 – 23:35.", defaultPos: { x: 850,  y: 36 } },
+          { id: "thu",     name: "Trần Minh Thư",      age: "27 tuổi (SN 1999)", role: "Trợ lý TK · GĐ Nội thất Ánh Dương", isVictim: false, avatarImg: "./DL_P6_Thu.webp",   bio: "Trợ lý thiết kế riêng của Hoàng Bảo Ngọc (SN 1999), đồng thời đứng tên Giám đốc Công ty TNHH Nội thất Ánh Dương — đơn vị nhận khoản nâng khống 8,5 tỷ đồng tại dự án Resort Thông Xanh.", defaultPos: { x: 1012, y: 28 } }
         ],
         suspectsLineup: [
-          { id: "ngoc",    code: "N°01", name: "Hoàng Bảo Ngọc",     role: "Kiến trúc sư trưởng", age: "34 tuổi", isCulprit: true,  avatarImg: "./DL_P1_Ngoc.webp" },
-          { id: "kien",    code: "N°02", name: "Hoàng Trung Kiên",   role: "Con trai út",         age: "27 tuổi", isCulprit: false, avatarImg: "./DL_P2_Kien.webp" },
-          { id: "quocanh", code: "N°03", name: "Hoàng Quốc Anh",     role: "Giám đốc Tài chính",  age: "41 tuổi", isCulprit: false, avatarImg: "./DL_P3_QuocAnh.webp" },
-          { id: "hang",    code: "N°04", name: "Đỗ Thanh Hằng",      role: "Vợ kế nạn nhân",      age: "48 tuổi", isCulprit: false, avatarImg: "./DL_P4_Hang.webp" },
-          { id: "nghia",   code: "N°05", name: "Nguyễn Trọng Nghĩa", role: "Trưởng ban Pháp chế", age: "46 tuổi", isCulprit: false, avatarImg: "./DL_P5_Nghia.webp" }
+          { id: "ngoc",    code: "N°01", name: "Hoàng Bảo Ngọc",     role: "Con gái thứ hai · KTS Trưởng",     age: "35 tuổi", isCulprit: true,  avatarImg: "./DL_P1_Ngoc.webp" },
+          { id: "kien",    code: "N°02", name: "Hoàng Trung Kiên",   role: "Con trai út · Đầu tư tiền số",     age: "28 tuổi", isCulprit: false, avatarImg: "./DL_P2_Kien.webp" },
+          { id: "quocanh", code: "N°03", name: "Hoàng Quốc Anh",     role: "Con trai cả · Giám đốc Tài chính", age: "39 tuổi", isCulprit: false, avatarImg: "./DL_P3_QuocAnh.webp" },
+          { id: "hang",    code: "N°04", name: "Đỗ Thanh Hằng",      role: "Vợ kế của nạn nhân",               age: "46 tuổi", isCulprit: false, avatarImg: "./DL_P4_Hang.webp" },
+          { id: "nghia",   code: "N°05", name: "Nguyễn Trọng Nghĩa", role: "Cháu ruột · Trưởng ban Pháp chế",  age: "41 tuổi", isCulprit: false, avatarImg: "./DL_P5_Nghia.webp" }
         ],
         packs: [
           { id: "pack-1", wave: 1, code: "TẬP 01", title: "Hiện trường & Pháp y", docs: ["DL_S1", "DL_S2", "DL_S3"] },
-          { id: "pack-2", wave: 1, code: "TẬP 02", title: "Lời khai Vòng 1", docs: ["DL_S4a", "DL_S4b", "DL_S4c"] },
-          { id: "pack-3", wave: 1, code: "TẬP 03", title: "Dữ liệu Zalo Gia đình & Công nợ", docs: ["DL_C1"] },
-          { id: "pack-4", wave: 2, code: "TẬP 04", title: "Tài chính, Thiết bị IT & Ngoại phạm", docs: ["DL_F1", "DL_F2", "DL_F3", "DL_C2"] },
-          { id: "pack-5", wave: 2, code: "TẬP 05", title: "Kỹ thuật Smart Home & Camera Vườn", docs: ["DL_L1", "DL_L2"] },
-          { id: "pack-6", wave: 3, code: "TẬP 06", title: "Đối chất Vòng 2: Tài chính & Pháp chế", docs: ["DL_N1", "DL_N3"] },
-          { id: "pack-7", wave: 3, code: "TẬP 07", title: "Đối chất Vòng 2: Kiến trúc & Trợ lý", docs: ["DL_N2", "DL_N4"] }
+          { id: "pack-2", wave: 1, code: "TẬP 02", title: "Lời khai Vòng 1 (5 người thừa kế)", docs: ["DL_S4a", "DL_S4b", "DL_S4c"] },
+          { id: "pack-3", wave: 1, code: "TẬP 03", title: "Dữ liệu Zalo & Ngoại phạm Bề mặt", docs: ["DL_C1"] },
+          { id: "pack-4", wave: 2, code: "TẬP 04", title: "Giao dịch, Kiểm toán & Nhân sự IT", docs: ["DL_F1", "DL_F2", "DL_F3"] },
+          { id: "pack-5", wave: 2, code: "TẬP 05", title: "Kỹ thuật Smart Home & Xác minh Ngoại phạm", docs: ["DL_C2", "DL_L1", "DL_L2"] },
+          { id: "pack-6", wave: 3, code: "TẬP 06", title: "Xác minh Hàng không & Hành trình Xuyên đêm", docs: ["DL_N1", "DL_N2"] },
+          { id: "pack-7", wave: 3, code: "TẬP 07", title: "Pháp y Số: Nhật ký Mạng & Phục hồi Di chúc", docs: ["DL_N3", "DL_N4"] }
         ],
         documents: [
-          // Đợt 1 — Hàng 1
-          { id: "DL_S1",  wave: 1, thumbType: "a4",      title: "Biên bản Khám nghiệm Hiện trường & Bảng ảnh Vật chứng", shortLabel: "DL_S1 Hiện trường", defaultPos: { x: 44,  y: 214 }, pages: ["./DL_S1_p1.webp", "./DL_S1_p2.webp"] },
-          { id: "DL_S2",  wave: 1, thumbType: "a4",      title: "Kết luận Giám định Pháp y Tử thi", shortLabel: "DL_S2 Pháp y", defaultPos: { x: 224, y: 224 }, pages: ["./DL_S2.webp"] },
-          { id: "DL_S3",  wave: 1, thumbType: "cctv",    title: "Nhật ký Khóa Thư phòng & Camera Hành lang Tầng 2", shortLabel: "DL_S3 Khóa & CAM-02", defaultPos: { x: 404, y: 210 }, pages: ["./DL_S3_log.webp", "./DL_S3_cam.webp"] },
-          { id: "DL_S4a", wave: 1, thumbType: "a4",      title: "Biên bản Ghi lời khai: Hoàng Bảo Ngọc", shortLabel: "DL_S4a Khai: Ngọc", defaultPos: { x: 590, y: 222 }, pages: ["./DL_S4a.webp"] },
-          { id: "DL_S4b", wave: 1, thumbType: "a4",      title: "Biên bản Ghi lời khai: Hoàng Trung Kiên & Đỗ Thanh Hằng", shortLabel: "DL_S4b Khai: Kiên/Hằng", defaultPos: { x: 766, y: 212 }, pages: ["./DL_S4b.webp"] },
-          { id: "DL_S4c", wave: 1, thumbType: "a4",      title: "Biên bản Ghi lời khai: Hoàng Quốc Anh & Nguyễn Trọng Nghĩa", shortLabel: "DL_S4c Khai: Q.Anh/Nghĩa", defaultPos: { x: 942, y: 224 }, pages: ["./DL_S4c.webp"] },
-          // Đợt 1 & Đợt 2 — Hàng 2
-          { id: "DL_C1",  wave: 1, thumbType: "phone",   title: "Nhóm Zalo Gia tộc Hoàng Gia & Tin nhắn Đòi nợ Kiên", shortLabel: "DL_C1 Zalo Gia tộc", defaultPos: { x: 54,  y: 426 }, pages: ["./DL_C1_1.webp", "./DL_C1_2.webp"] },
-          { id: "DL_F1",  wave: 2, thumbType: "receipt", title: "Hóa đơn Circle K TSN (23:08) & Phiếu ETC Định An (21:12)", shortLabel: "DL_F1 Circle K & ETC", defaultPos: { x: 232, y: 434 }, pages: ["./DL_F1.webp"] },
-          { id: "DL_F2",  wave: 2, thumbType: "a4",      title: "Báo cáo Kiểm toán Resort Thông Xanh (8,5 tỷ — Ánh Dương)", shortLabel: "DL_F2 Kiểm toán 8,5 tỷ", defaultPos: { x: 408, y: 422 }, pages: ["./DL_F2.webp"] },
-          { id: "DL_F3",  wave: 2, thumbType: "ledger",  title: "Danh bạ Nhân sự Khối Kiến trúc & Sổ Cấp phát Thiết bị IT", shortLabel: "DL_F3 Nhân sự & IT", defaultPos: { x: 586, y: 432 }, pages: ["./DL_F3.webp"] },
-          { id: "DL_C2",  wave: 2, thumbType: "phone",   title: "Video Call Zalo Kiên (43p) & App Garmin Bà Hằng", shortLabel: "DL_C2 Zalo & Garmin", defaultPos: { x: 768, y: 420 }, pages: ["./DL_C2_1.webp", "./DL_C2_2.webp"] },
-          { id: "DL_L1",  wave: 2, thumbType: "a4",      title: "Hồ sơ Kỹ thuật Smart Home HUB_T2 & Log Khóa Căn hộ Q2", shortLabel: "DL_L1 Smart Home & Q2", defaultPos: { x: 944, y: 430 }, pages: ["./DL_L1_1.webp", "./DL_L1_2.webp"] },
-          // Đợt 2 & Đợt 3 — Hàng 3
-          { id: "DL_L2",  wave: 2, thumbType: "cctv",    title: "Camera CAM-04 Nhà khách Cuối vườn (22:35–23:35)", shortLabel: "DL_L2 CAM-04 Vườn", defaultPos: { x: 64,  y: 642 }, pages: ["./DL_L2.webp"] },
-          { id: "DL_N1",  wave: 3, thumbType: "a4",      title: "Biên bản Ghi lời khai Bổ sung: Hoàng Quốc Anh", shortLabel: "DL_N1 ĐC: Quốc Anh", defaultPos: { x: 256, y: 650 }, pages: ["./DL_N1.webp"] },
-          { id: "DL_N3",  wave: 3, thumbType: "a4",      title: "Biên bản Ghi lời khai Bổ sung: Nguyễn Trọng Nghĩa", shortLabel: "DL_N3 ĐC: Nghĩa", defaultPos: { x: 444, y: 638 }, pages: ["./DL_N3.webp"] },
-          { id: "DL_N2",  wave: 3, thumbType: "a4",      title: "Biên bản Ghi lời khai Bổ sung: Hoàng Bảo Ngọc", shortLabel: "DL_N2 ĐC: Bảo Ngọc", defaultPos: { x: 632, y: 648 }, pages: ["./DL_N2_1.webp", "./DL_N2_2.webp"] },
-          { id: "DL_N4",  wave: 3, thumbType: "a4",      title: "Biên bản Ghi lời khai Bổ sung: Trần Minh Thư", shortLabel: "DL_N4 ĐC: Minh Thư", defaultPos: { x: 820, y: 640 }, pages: ["./DL_N4.webp"] }
+          // Đợt 1 — Hàng 1 (6 tài liệu)
+          { id: "DL_S1",  wave: 1, thumbType: "a4",       title: "Biên bản Khám nghiệm Hiện trường & Bảng ảnh", shortLabel: "DL_S1 Hiện trường", defaultPos: { x: 44,  y: 214 }, pages: ["./DL_S1_p1.webp", "./DL_S1_p2.webp"] },
+          { id: "DL_S2",  wave: 1, thumbType: "a4",       title: "Kết luận Giám định Pháp y (26/1205-PY)", shortLabel: "DL_S2 Pháp y", defaultPos: { x: 224, y: 224 }, pages: ["./DL_S2.webp"] },
+          { id: "DL_S3",  wave: 1, thumbType: "cctv",     title: "Nhật ký Khóa Thông minh & Camera An ninh Tầng 2", shortLabel: "DL_S3 Khóa & CAM-02", defaultPos: { x: 404, y: 210 }, pages: ["./DL_S3_log.webp", "./DL_S3_cam.webp"] },
+          { id: "DL_S4a", wave: 1, thumbType: "a4",       title: "Biên bản Lời khai: Hoàng Bảo Ngọc", shortLabel: "DL_S4a Khai: Ngọc", defaultPos: { x: 590, y: 222 }, pages: ["./DL_S4a.webp"] },
+          { id: "DL_S4b", wave: 1, thumbType: "a4",       title: "Biên bản Lời khai: Hoàng Trung Kiên & Đỗ Thanh Hằng", shortLabel: "DL_S4b Khai: Kiên/Hằng", defaultPos: { x: 766, y: 212 }, pages: ["./DL_S4b.webp"] },
+          { id: "DL_S4c", wave: 1, thumbType: "a4",       title: "Biên bản Lời khai: Hoàng Quốc Anh & Nguyễn Trọng Nghĩa", shortLabel: "DL_S4c Khai: Q.Anh/Nghĩa", defaultPos: { x: 942, y: 224 }, pages: ["./DL_S4c.webp"] },
+          // Đợt 1 & Đợt 2 — Hàng 2 (6 tài liệu)
+          { id: "DL_C1",  wave: 1, thumbType: "phone",    title: "Zalo Gia tộc Hoàng Gia & Tin nhắn Chủ nợ Kiên", shortLabel: "DL_C1 Zalo Gia tộc", defaultPos: { x: 54,  y: 426 }, pages: ["./DL_C1_1.webp", "./DL_C1_2.webp"] },
+          { id: "DL_F1",  wave: 2, thumbType: "receipt",  title: "Hóa đơn Circle K Tân Sơn Nhất & ETC Trạm Định An", shortLabel: "DL_F1 Circle K & ETC", defaultPos: { x: 232, y: 434 }, pages: ["./DL_F1.webp"] },
+          { id: "DL_F2",  wave: 2, thumbType: "a4",       title: "Báo cáo Kiểm toán Nội bộ (Nâng khống 8,5 tỷ)", shortLabel: "DL_F2 Kiểm toán 8,5 tỷ", defaultPos: { x: 408, y: 422 }, pages: ["./DL_F2.webp"] },
+          { id: "DL_F3",  wave: 2, thumbType: "a4",       title: "Danh bạ Khối Kiến trúc & Sổ Cấp phát Thiết bị IT", shortLabel: "DL_F3 Nhân sự & IT", defaultPos: { x: 586, y: 432 }, pages: ["./DL_F3.webp"] },
+          { id: "DL_C2",  wave: 2, thumbType: "phone",    title: "Video Call Zalo Kiên & Dữ liệu Giấc ngủ Garmin Bà Hằng", shortLabel: "DL_C2 Zalo & Garmin", defaultPos: { x: 768, y: 420 }, pages: ["./DL_C2_1.webp", "./DL_C2_2.webp"] },
+          { id: "DL_L1",  wave: 2, thumbType: "a4",       title: "Hồ sơ Kỹ thuật Smart Home & Nhật ký Khóa Căn hộ Q2", shortLabel: "DL_L1 Smart Home & Q2", defaultPos: { x: 944, y: 430 }, pages: ["./DL_L1_1.webp", "./DL_L1_2.webp"] },
+          // Đợt 2 & Đợt 3 — Hàng 3 (5 tài liệu)
+          { id: "DL_L2",  wave: 2, thumbType: "cctv",     title: "Trích xuất CAM-04 Nhà khách Sân vườn (22:35 – 23:35)", shortLabel: "DL_L2 CAM-04 Vườn", defaultPos: { x: 64,  y: 642 }, pages: ["./DL_L2.webp"] },
+          { id: "DL_N1",  wave: 3, thumbType: "a4",       title: "Xác minh Chuyến bay VA-219 (NO-SHOW) & Lời khai Trần Minh Thư", shortLabel: "DL_N1 VA-219 & Thư", defaultPos: { x: 256, y: 650 }, pages: ["./DL_N1.webp"] },
+          { id: "DL_N2",  wave: 3, thumbType: "evidence", title: "ETC Dầu Giây, Sơ đồ Đèo Mimosa & Camera Petrolimex Đạ Huoai", shortLabel: "DL_N2 Mimosa & Đạ Huoai", defaultPos: { x: 444, y: 638 }, pages: ["./DL_N2_1.webp", "./DL_N2_2.webp"] },
+          { id: "DL_N3",  wave: 3, thumbType: "cctv",     title: "Nhật ký Router Wi-Fi Tầng 1 (MAC iPad & Lệnh SYSTEM_REBOOT)", shortLabel: "DL_N3 Router & MAC", defaultPos: { x: 632, y: 648 }, pages: ["./DL_N3.webp"] },
+          { id: "DL_N4",  wave: 3, thumbType: "evidence", title: "Bản Phục hồi AutoSave (22:50) Trang 4 Di chúc", shortLabel: "DL_N4 AutoSave Di chúc", defaultPos: { x: 820, y: 640 }, pages: ["./DL_N4.webp"] }
         ],
         stage1Questions: [
           {
             id: "c3-s1-q1",
             kicker: "CHẶNG 1 · CÂU HỎI 1/3",
-            question: "DẤU HIỆU BẤT THƯỜNG NÀO PHÁ VỠ GIẢ THUYẾT 'PHÒNG KÍN TUYỆT ĐỐI' CỦA THƯ PHÒNG TẦNG 2?",
-            subtitle: "Đối chiếu Nhật ký khóa Smart Home [DL_S3] với khung giờ tử vong trong Kết luận Pháp y [DL_S2].",
-            hint: "Kiểm tra các mốc bất thường trên camera hành lang tầng 2 (CAM-02) trong khoảng 22:45 – 23:30.",
+            question: "TRONG KHUNG GIỜ TỬ VONG 22:45 – 23:30 (TẬP TRUNG QUANH 23:02), DỮ LIỆU AN NINH TẦNG 2 [DL_S3] GHI NHẬN ĐIỂM BẤT THƯỜNG KỸ THUẬT NÀO?",
+            subtitle: "Đối chiếu Nhật ký khóa Smart Home HUB_T2 và log camera hành lang tầng 2 [DL_S3] với Kết luận Pháp y [DL_S2].",
+            hint: "Kiểm tra số lượt mở cửa được ghi trên khóa HUB_T2 so với hai mốc mất tín hiệu bất thường của camera CAM-02.",
             choices: [
-              { key: "A", text: "Thẻ Master của quản gia ghi nhận 2 lần quẹt cửa không hợp lệ lúc 22:50 và 23:12, nhưng hệ thống HUB_T2 bị treo không mở chốt" },
-              { key: "B", text: "Cửa sổ kính thư phòng tầng 2 bị nạy khóa từ bên ngoài bằng xà beng sắt, để lại vết xước sâu khớp khung giờ tử vong 23:02" },
-              { key: "C", text: "CAM-02 hành lang tầng 2 bị mất tín hiệu và khởi động lại đúng 2 lần (90 giây mỗi lần) lúc 22:54:05 và 23:07:30, trùng khung giờ tử vong quanh 23:02", correct: true },
-              { key: "D", text: "Nguồn điện tổng toàn bộ biệt thự bị cắt cầu dao trong 15 phút từ 22:55 đến 23:10 khiến toàn bộ đèn và khóa điện từ đều tắt nguồn" }
+              { key: "A", text: "Thẻ Master của quản gia ghi nhận 2 lần quẹt cửa không hợp lệ lúc 22:50 và 23:12, nhưng hệ thống HUB_T2 bị treo không nhả chốt điện từ" },
+              { key: "B", text: "Nguồn điện tổng toàn biệt thự bị cắt cầu dao liên tục 15 phút từ 22:55 đến 23:10 khiến toàn bộ đèn hành lang và hệ thống khóa đều tắt" },
+              { key: "C", text: "Khóa thư phòng không ghi lượt mở nào, nhưng CAM-02 hành lang tầng 2 mất tín hiệu và khởi động lại đúng 2 lần (mỗi lần 90 giây) lúc 22:54:05 và 23:07:30", correct: true },
+              { key: "D", text: "Cửa sổ kính thư phòng tầng 2 bị cảm biến rung báo động lúc 22:58 do có người nạy chốt khóa từ ban công ngoài trời vào bên trong" }
             ]
           },
           {
             id: "c3-s1-q2",
             kicker: "CHẶNG 1 · CÂU HỎI 2/3",
-            question: "DẤU VẾT VẬT LÝ NÀO CHO THẤY HUNG THỦ ĐÃ LẺN TỪ RỪNG THÔNG PHÍA SAU VÀO BIỆT THỰ?",
-            subtitle: "Soi kỹ Biên bản Khám nghiệm Hiện trường & Bảng ảnh Vật chứng [DL_S1] (2 trang).",
-            hint: "Chú ý tình trạng cửa ban công hông sau tầng 1 và đặc điểm dấu giày/bốt in trên nền gạch.",
+            question: "TRÊN BẬC THỀM CỬA BAN CÔNG HÔNG SAU TẦNG 1 (CHỐT GẠT BỊ MỞ), CẢNH SÁT THU ĐƯỢC DẤU VẾT VẬT LÝ NÀO KHÔNG KHỚP VỚI 4 NGƯỜI KHAI Ở TRONG NHÀ?",
+            subtitle: "Đối chiếu Biên bản Khám nghiệm Hiện trường [DL_S1] với cỡ giày dép của các nhân vật trong [DL_S4b] và [DL_S4c].",
+            hint: "Chú ý loại giày, kích cỡ giày và tạp chất dính trên nền gạch ngay lối cửa ban công hông sau tầng 1.",
             choices: [
-              { key: "A", text: "Chốt cửa ban công hông sau tầng 1 mở sẵn và nền gạch dính 2 dấu gót bốt da đế vuông nữ cỡ 37 (23,5 cm) dính đất ẩm, lá thông nát", correct: true },
-              { key: "B", text: "Cửa phụ nhà bếp tầng trệt bị phá bản lề từ bên ngoài và trên thảm chùi chân có 3 vết giày thể thao nam cỡ 42 dính bùn đỏ" },
-              { key: "C", text: "Hàng rào lưới thép sát đồi thông bị cắt thủng rộng 60 cm, cạnh đó rơi chiếc bật lửa Zippo bám nhựa thông và tro giấy cháy dở" },
-              { key: "D", text: "Ban công tầng 2 nối thông thư phòng có vết dây thừng buộc vào lan can sắt và dấu dép bông đế phẳng cỡ 36 dính sương đêm" }
+              { key: "A", text: "02 dấu gót bốt da đế vuông nữ cỡ 37 (23,5 cm) dính đất ẩm và lá thông nát (trong khi Quốc Anh cỡ 42, Nghĩa cỡ 41, Kiên là nam giới và bà Hằng chỉ đi dép bông đế phẳng cỡ 36)", correct: true },
+              { key: "B", text: "03 dấu giày thể thao nam cỡ 42 dính bùn đất đỏ đồi thông kéo dài từ cửa phụ nhà bếp tầng trệt lên cầu thang gỗ dẫn sang hành lang tầng 2" },
+              { key: "C", text: "Vết sợi len áo khoác màu xanh rêu vướng trên chốt cửa sổ cùng dấu dép bông đế phẳng cỡ 36 dính nhiều sương đêm và nhựa thông tươi" },
+              { key: "D", text: "Dấu cạy kim loại sâu trên khung nhôm cửa ban công cùng một mẩu bật lửa Zippo bám đầy đất ẩm rừng thông và tàn tro giấy cháy dở" }
             ]
           },
           {
             id: "c3-s1-q3",
             kicker: "CHẶNG 1 · CÂU HỎI 3/3",
-            question: "VÌ SAO LỜI KHAI VÒNG 1 CỦA HOÀNG QUỐC ANH VÀ NGUYỄN TRỌNG NGHĨA BỊ ĐÁNH DẤU NGHI VẤN?",
-            subtitle: "Đọc kỹ ghi nhận của Điều tra viên trong Biên bản Ghi lời khai [DL_S4c].",
-            hint: "Chú ý phản ứng và mốc thời gian cụ thể mà cả hai người này đều tránh né khi được hỏi.",
+            question: "GIỮA CÁC LỜI KHAI VÒNG 1 ([DL_S4b], [DL_S4c], [DL_C1]), CHI TIẾT NÀO CẦN LẬP TỨC XÁC MINH NGOẠI PHẠM Ở ĐỢT 2?",
+            subtitle: "Tổng hợp mâu thuẫn tài chính, vật chứng rơi tại hiện trường và phản ứng lúng túng của các người thừa kế.",
+            hint: "Xem kỹ khoản nợ & khung giờ gọi video của Kiên, cũng như khung giờ mà cả Quốc Anh và Nghĩa đều tránh né.",
             choices: [
-              { key: "A", text: "Cả hai người đều thừa nhận đã lên hành lang tầng 2 gặp ông Vinh sau 22:30 nhưng lại khai sai khác hoàn toàn về nội dung di chúc" },
-              { key: "B", text: "Cả hai cùng từ chối nộp điện thoại cá nhân cho cơ quan điều tra và yêu cầu phải có luật sư riêng mới tiếp tục ký biên bản" },
-              { key: "C", text: "Hoàng Quốc Anh tố cáo Nguyễn Trọng Nghĩa xé trang 4 bản di chúc, còn ông Nghĩa lại khẳng định thấy Quốc Anh cầm chặn giấy đồng" },
-              { key: "D", text: "Cả hai đều khai ở yên trong phòng riêng nhưng lúng túng rõ rệt khi bị hỏi chi tiết về khung giờ 22:35 – 23:35", correct: true }
+              { key: "A", text: "Đỗ Thanh Hằng thừa nhận đã vào thư phòng lúc 22:50 để lấy giấy tờ nhà đất nhưng từ chối cung cấp dữ liệu đồng hồ Garmin theo dõi giấc ngủ" },
+              { key: "B", text: "Quản gia thừa nhận đã làm thất lạc thẻ Master dự phòng ngay sau bữa cơm giỗ và không nhớ chính xác thời điểm khóa cổng rào biệt thự" },
+              { key: "C", text: "Hoàng Quốc Anh tố cáo Nguyễn Trọng Nghĩa xé Trang 4 bản di chúc, còn ông Nghĩa lại khai thấy Kiên cầm chặn giấy đồng rời hành lang tầng 2" },
+              { key: "D", text: "Hoàng Trung Kiên nợ 3,2 tỷ, gõ cửa thư phòng lúc 22:38 và rơi bật lửa Zippo (khai gọi video bạn gái 22:45–23:28); đồng thời Quốc Anh và Nghĩa trả lời lúng túng về khung giờ 22:35–23:35", correct: true }
             ]
           }
         ],
         caseUpdates: {
           1: {
             dateline: "CHIỀU THỨ BẢY 05/12/2026 · CÔNG AN TP. ĐÀ LẠT",
-            p1: "Phân tích Chặng 1 xác nhận giả thuyết 'phòng kín tuyệt đối' có lỗ hổng lớn tại hai mốc mất tín hiệu 90 giây của CAM-02 (22:54:05 và 23:07:30) cùng dấu gót bốt da nữ cỡ 37 lẻn qua cửa ban công hông sau tầng 1 [DL_S1][DL_S3].",
-            callout: "Tổ điều tra vừa thu thập Tập 04 & Tập 05: Hóa đơn Circle K Tân Sơn Nhất (23:08) & ETC Định An (21:12), Báo cáo Kiểm toán 8,5 tỷ Công ty Ánh Dương, Danh bạ Nhân sự & Thiết bị IT, dữ liệu Zalo Video Call của Kiên, App Garmin của bà Hằng, Hồ sơ Kỹ thuật Smart Home HUB_T2 — Log khóa căn hộ Quận 2 và Camera CAM-04 nhà khách cuối vườn.",
+            p1: "Phân tích Chặng 1 xác nhận giả thuyết 'phòng kín tuyệt đối' bị phá vỡ tại hai mốc mất tín hiệu 90 giây của CAM-02 (22:54:05 – 22:55:35 và 23:07:30 – 23:09:00) cùng 2 dấu gót bốt da đế vuông nữ cỡ 37 lẻn qua cửa ban công hông sau tầng 1 [DL_S1][DL_S3].",
+            callout: "Tổ điều tra vừa thu thập Tập 04 & Tập 05: Hóa đơn Circle K Tân Sơn Nhất (23:08) & ETC Định An (21:12), Báo cáo Kiểm toán 8,5 tỷ Công ty Nội thất Ánh Dương, Danh bạ Khối Kiến trúc & Sổ Cấp phát Thiết bị IT, Video Call Zalo của Kiên, App Garmin của bà Hằng, Hồ sơ Kỹ thuật Smart Home & Nhật ký Khóa căn hộ Q2, cùng Camera CAM-04 nhà khách sân vườn.",
             p2: "Hãy bóc Tập 04 và Tập 05 trên cột phải, loại trừ từng mồi nhử ngoại phạm và tìm ra kẻ thật sự đứng sau màn kịch phòng kín Smart Home + ngoại phạm 300 km.",
             explainTitle: "GIẢI THÍCH LOGIC CHẶNG 1 — HỒ SƠ 26/1205-ĐL",
-            explainBody: "• <strong>Phá vỡ phòng kín [DL_S2][DL_S3]:</strong> Dù nhật ký khóa HUB_T2 không ghi lượt mở cửa sau 21:02, CAM-02 hành lang tầng 2 lại tắt và khởi động lại đúng 2 lần (90 giây/lần) lúc 22:54:05 và 23:07:30 — ôm trọn thời điểm tử vong quanh 23:02.<br>• <strong>Đường đột nhập [DL_S1]:</strong> Chốt cửa ban công hông sau tầng 1 mở sẵn, nền gạch in 2 dấu gót bốt da đế vuông nữ cỡ 37 (23,5 cm) dính đất ẩm và lá thông nát.<br>• <strong>Điểm ngờ vực [DL_S4c]:</strong> Hoàng Quốc Anh và Nguyễn Trọng Nghĩa khai ở yên trong phòng nhưng cùng lúng túng khi bị hỏi về khung giờ 22:35 – 23:35."
+            explainBody: "• <strong>Phá vỡ phòng kín [DL_S2][DL_S3]:</strong> Dù nhật ký khóa HUB_T2 không ghi lượt mở cửa sau 21:02, CAM-02 hành lang tầng 2 lại ngắt tín hiệu và khởi động lại đúng 2 lần (90 giây/lần) lúc 22:54:05 – 22:55:35 và 23:07:30 – 23:09:00 — ôm trọn thời điểm tử vong quanh 23:02.<br>• <strong>Dấu vết đột nhập [DL_S1]:</strong> Chốt cửa ban công hông sau tầng 1 mở sẵn, bậc thềm in 2 dấu gót bốt da đế vuông nữ cỡ 37 (23,5 cm) dính đất ẩm và lá thông nát — không khớp cỡ giày dép của 4 người đang khai ở trong nhà.<br>• <strong>Nghi vấn cần xác minh [DL_S4b][DL_S4c][DL_C1]:</strong> Kiên nợ 3,2 tỷ, gõ cửa thư phòng lúc 22:38 và rơi bật lửa Zippo; đồng thời Quốc Anh và Nghĩa lúng túng về khung giờ 22:35 – 23:35."
           },
           2: {
             dateline: "SÁNG CHỦ NHẬT 06/12/2026 · PHÒNG HỎI CUNG — CÔNG AN TP. ĐÀ LẠT",
-            p1: "Thượng úy đã giải oan thành công cho cả 4 mồi nhử và lật tẩy ngoạn mục màn kịch ngoại phạm 300 km của Hoàng Bảo Ngọc. Cơ quan điều tra lập tức triệu tập lấy lời khai đối chất vòng 2 đối với Hoàng Quốc Anh, Nguyễn Trọng Nghĩa, Hoàng Bảo Ngọc và trợ lý Trần Minh Thư.",
-            callout: "Tập 06 & Tập 07 đã được niêm phong chuyển về bàn: Lời khai vòng 2 của Hoàng Bảo Ngọc [DL_N2] tự mâu thuẫn nặng nề về giờ bay so với vòng 1 và camera cổng, đồng thời lời khai của Trần Minh Thư [DL_N4] hé lộ sự thật về chiếc thẻ Mastercard tại Circle K Tân Sơn Nhất lúc 23:08.",
-            p2: "Trước bàn hỏi cung, Hoàng Bảo Ngọc vẫn giữ vẻ điềm tĩnh của một Kiến trúc sư trưởng để bác bỏ mọi cáo buộc. Hãy bóc Tập 06 & Tập 07 rồi bấm ĐỐI CHẤT HOÀNG BẢO NGỌC để bẻ gãy trọn vẹn 4 lời khai ngụy biện.",
+            p1: "Thượng úy Thái Minh Đạt đã giải oan chặt chẽ cho cả 4 mồi nhử và lật tẩy màn kịch ngoại phạm 300 km của Hoàng Bảo Ngọc. Cơ quan điều tra lập tức triển khai xác minh hàng không VietAir, truy vết hành trình đèo Mimosa — Quốc lộ 20, trích xuất Router Wi-Fi Tầng 1 và phục hồi ổ cứng máy tính thư phòng.",
+            callout: "Tập 06 & Tập 07 vừa chuyển về bàn: Công văn VietAir xác nhận ghế 14A của Ngọc là NO-SHOW cùng lời khai thú nhận của Trần Minh Thư [DL_N1]; Sơ đồ đèo Mimosa, Camera Petrolimex Đạ Huoai (02:38) & ETC Dầu Giây (04:52) [DL_N2]; Nhật ký Router Wi-Fi ghi rõ MAC iPad A4:83:E7:2B:91:0C gửi 2 lệnh SYSTEM_REBOOT [DL_N3]; và Bản phục hồi AutoSave Trang 4 Di chúc lúc 22:50:12 [DL_N4].",
+            p2: "Trước bàn hỏi cung, Hoàng Bảo Ngọc vẫn giữ vẻ điềm tĩnh để bác bỏ mọi cáo buộc. Hãy bóc Tập 06 & Tập 07, soi kỹ 5 trang chứng cứ pháp y số rồi bấm ĐỐI CHẤT HOÀNG BẢO NGỌC để bẻ gãy trọn vẹn 4 lời khai ngụy biện.",
             explainTitle: "GIẢI THÍCH LOGIC CHẶNG 2 — PHÁ BẪY NGOẠI PHẠM 300 KM",
-            explainBody: "• <strong>Giải oan 4 mồi nhử:</strong> Hoàng Trung Kiên gọi Video Zalo 43 phút (22:45–23:28) có đồng hồ tường 23:04 [DL_C2]; bà Đỗ Thanh Hằng ngủ sâu 0 bước chân trên App Garmin [DL_C2]; Quốc Anh & Trọng Nghĩa ngồi bàn hồ sơ kiểm toán cùng nhau trên CAM-04 nhà khách cuối vườn từ 22:35 đến 23:35 [DL_L2].<br>• <strong>Điểm chết của Hoàng Bảo Ngọc:</strong> Hồ sơ Smart Home [DL_L1] chứng minh có UPS 2000VA, chỉ lệnh <code>SYSTEM_REBOOT</code> từ tài khoản Admin mới tắt CAM-02 90 giây & nhả chốt cửa Fail-Safe; đồng thời Log căn hộ Quận 2 [DL_L1] cho thấy 00:15 mở bằng mã PIN dự phòng, đến tận 06:04 sáng 05/12 mới mở từ bên ngoài bằng Vân tay #01 của Ngọc!"
+            explainBody: "• <strong>Giải oan 4 mồi nhử:</strong> Hoàng Trung Kiên gọi Video Zalo 43 phút 17 giây (22:45–23:28) có đồng hồ tường 23:04 [DL_C2]; bà Đỗ Thanh Hằng ngủ sâu 0 bước chân trên Garmin & không có độc chất [DL_C2][DL_S2]; Quốc Anh & Trọng Nghĩa ngồi uống trà bàn việc liên tục tại nhà khách sân vườn trên CAM-04 từ 22:35 đến 23:35 [DL_L2].<br>• <strong>Điểm chết của Hoàng Bảo Ngọc:</strong> Công ty TNHH Nội thất Ánh Dương (nâng khống 8,5 tỷ) do trợ lý riêng Trần Minh Thư đứng tên [DL_F2][DL_F3]; hệ thống HUB_T2 có UPS 2000VA nên chỉ lệnh <code>SYSTEM_REBOOT</code> từ Admin mới mở Fail-Safe 90s; và Log căn hộ Quận 2 [DL_L1] phơi bày hai lần mở từ BÊN NGOÀI (00:15:40 bằng Mã PIN, tận 06:04:12 sáng 05/12 mới mở bằng Vân tay #01 của Ngọc)."
           }
         },
         confrontTurns: [
           {
             id: "c3-t1",
-            quote: "“Tôi đã bay về TP.HCM từ chiều 04/12, ngủ sớm từ 22h và ở yên trong căn hộ Quận 2 suốt đêm!”",
-            source: "Hoàng Bảo Ngọc · Đối chất Vòng 2",
-            hint: "Trình Camera cổng/nhật ký ghi rõ Ngọc rời biệt thự Đà Lạt lúc 20:45 [DL_S3], Phiếu ETC Định An lúc 21:12 [DL_F1] hoặc Log khóa căn hộ Quận 2 mở bằng mã PIN lúc 00:15 và Vân tay #01 lúc 06:04 sáng 05/12 [DL_L1].",
-            validDocs: ["DL_S3", "DL_F1", "DL_L1"]
+            quote: "“Đêm 04/12 tôi bay chuyến VA-219 đáp Tân Sơn Nhất lúc 22h55, nhắn vào nhóm gia đình lúc 22h58, quẹt thẻ Circle K lúc 23h08 rồi về căn hộ Quận 2 lúc 00h15. Lúc bố gặp nạn tôi ở cách Đà Lạt 300 km!”",
+            source: "Hoàng Bảo Ngọc · Biên bản DL_S4a",
+            hint: "Trình Xác minh chuyến bay VA-219 (ghế 14A NO-SHOW) & lời khai Trần Minh Thư cầm máy/thẻ/PIN bay hộ [DL_N1] hoặc Nhật ký khóa căn hộ Quận 2 mở bằng Mã PIN lúc 00:15:40 và Vân tay #01 lúc 06:04:12 [DL_L1].",
+            validDocs: ["DL_N1", "DL_L1"]
           },
           {
             id: "c3-t2",
-            quote: "“Hóa đơn Circle K Tân Sơn Nhất lúc 23h08 chứng minh thẻ của tôi đang ở TP.HCM, không thể ở Đà Lạt!”",
+            quote: "“Xe Volvo XC60 51K-719.05 của tôi đi qua trạm ETC Định An lúc 21h12 và gửi qua đêm tại bãi sân bay Liên Khương, hoàn toàn không quay ngược qua trạm thu phí!”",
             source: "Hoàng Bảo Ngọc · Phòng Hỏi cung",
-            hint: "Trình Hóa đơn Circle K phương thức Contactless không cần PIN [DL_F1], Lời khai bổ sung mâu thuẫn của chính Ngọc [DL_N2] hoặc Lời khai trợ lý Trần Minh Thư thừa nhận cầm thẻ quẹt hộ [DL_N4].",
-            validDocs: ["DL_F1", "DL_N2", "DL_N4"]
+            hint: "Trình Hồ sơ ETC Dầu Giây (04:52:18), Sơ đồ tuyến quay đầu Đèo Mimosa (QL20 cũ) né hoàn toàn Trạm ETC Định An & Camera + hóa đơn tiền mặt Petrolimex Đạ Huoai lúc 02:38 [DL_N2].",
+            validDocs: ["DL_N2"]
           },
           {
             id: "c3-t3",
-            quote: "“Cửa thư phòng khóa điện tử tự chốt, mưa gió làm sụt áp camera thôi chứ tôi không hề can thiệp mở cửa!”",
+            quote: "“Cửa thư phòng khóa điện tử tự chốt, suốt từ 21h02 đến sáng không hề ghi nhận lượt mở nào. Camera tầng 2 mất tín hiệu là do mưa gió sụt áp điện lưới!”",
             source: "Hoàng Bảo Ngọc · Phòng Hỏi cung",
-            hint: "Trình Hồ sơ kỹ thuật Smart Home có UPS 2000VA & lệnh SYSTEM_REBOOT kích hoạt Fail-Safe [DL_L1], Nhật ký CAM-02 khởi động lại đúng 2 lần 90 giây [DL_S3] hoặc Hiện trường chốt ban công mở sẵn & dấu gót bốt da nữ cỡ 37 [DL_S1].",
-            validDocs: ["DL_L1", "DL_S3", "DL_S1"]
+            hint: "Trình Nhật ký Router Wi-Fi Tầng 1 chứng minh nguồn điện AC_POWER_NORMAL và MAC A4:83:E7:2B:91:0C gửi 2 lệnh SYSTEM_REBOOT lúc 22:54:05 & 23:07:30 [DL_N3], Hồ sơ kỹ thuật UPS 2000VA & Fail-Safe [DL_L1] hoặc Sổ cấp phát thiết bị IT xác nhận MAC đó là iPad Pro của Ngọc [DL_F3].",
+            validDocs: ["DL_N3", "DL_L1", "DL_F3"]
           },
           {
             id: "c3-t4",
-            quote: "“Báo cáo kiểm toán 8,5 tỷ liên quan Công ty Ánh Dương của Trần Minh Thư, tôi không có động cơ hại bố mình!”",
+            quote: "“Trên mẩu di chúc cháy dở trong lò sưởi còn ghi tên bà Đỗ Thanh Hằng. Tôi không liên quan đến Công ty Ánh Dương và chẳng có lý do gì để hại bố mình!”",
             source: "Hoàng Bảo Ngọc · Phòng Hỏi cung",
-            hint: "Trình Báo cáo Kiểm toán Resort Thông Xanh 8,5 tỷ chảy về Công ty TNHH Nội thất Ánh Dương [DL_F2] hoặc Danh bạ Nhân sự Khối Kiến trúc chứng minh Trần Minh Thư là trợ lý riêng báo cáo trực tiếp cho Ngọc [DL_F3].",
-            validDocs: ["DL_F2", "DL_F3"]
+            hint: "Trình Bản phục hồi AutoSave (22:50:12) Trang 4 Di chúc chứng minh bà Hằng được hưởng quyền ở trọn đời + 15% cổ tức còn Ngọc bị tước sạch 30% cổ phần [DL_N4], Báo cáo Kiểm toán 8,5 tỷ [DL_F2] hoặc Danh bạ Nhân sự xác nhận Trần Minh Thư là trợ lý riêng của Ngọc [DL_F3].",
+            validDocs: ["DL_N4", "DL_F2", "DL_F3"]
           }
         ],
         truthTimeline: [
-          { time: "04/12 · 19:30", text: "Trong bữa cơm giỗ gia tộc tại Biệt thự Sương Mù, ông Hoàng Thế Vinh tuyên bố đã nắm Báo cáo kiểm toán KT-261203/TX về khoản nâng khống 8,5 tỷ đồng tại Công ty Ánh Dương và sẽ sửa di chúc ngay trong đêm." },
-          { time: "04/12 · 20:40", text: "Hoàng Bảo Ngọc âm thầm gạt mở sẵn chốt cửa ban công hông sau tầng 1, rồi mặc áo khoác dạ kem và bốt da đế vuông cỡ 37 rời cổng biệt thự lúc 20:45 để xuất hiện rõ trên camera CAM-01." },
-          { time: "04/12 · 21:02–21:12", text: "Ông Vinh vào thư phòng tầng 2, đóng khóa điện từ HUB_T2 tự chốt. Xe của Ngọc qua trạm ETC Định An lúc 21:12 để dựng dấu vết rời Đà Lạt, trước khi vòng đường rừng thông quay lại gần biệt thự." },
-          { time: "04/12 · 22:35–23:35", text: "Hoàng Trung Kiên gõ cửa thư phòng lúc 22:38 (rơi bật lửa Zippo) rồi gọi Video Zalo 43 phút (22:45–23:28); bà Hằng ngủ sâu đo bằng Garmin; Quốc Anh & Trọng Nghĩa ngồi bàn hồ sơ ở nhà khách cuối vườn (CAM-04)." },
-          { time: "04/12 · 22:54:05", text: "Lẻn vào từ rừng thông qua ban công hông sau tầng 1 (để lại 2 dấu gót bốt da nữ cỡ 37 dính đất ẩm & lá thông), Ngọc gửi lệnh SYSTEM_REBOOT từ tài khoản Admin làm HUB_T2 ngắt CAM-02 đúng 90 giây và kích hoạt Fail-Safe PCCC tự nhả chốt cửa thư phòng không ghi nhật ký." },
-          { time: "04/12 · 23:02–23:08", text: "Ngọc dùng chặn giấy đồng đánh vào vùng chẩm phải khiến ông Vinh tử vong, xé Trang 4 bản di chúc mới và đốt mẩu giấy đánh lạc hướng vào lò sưởi. Cùng lúc 23:08 tại TP.HCM, trợ lý Trần Minh Thư cầm thẻ Mastercard của Ngọc quẹt Contactless tại Circle K Tân Sơn Nhất." },
-          { time: "04/12 · 23:07:30", text: "Ngọc kích hoạt lệnh SYSTEM_REBOOT lần 2 (ngắt CAM-02 đúng 90 giây) để thoát khỏi thư phòng, khép chốt tự khóa rồi lái xe xuyên đêm từ Đà Lạt về TP.HCM." },
-          { time: "05/12 · 00:15 & 06:04", text: "Trợ lý Thư về căn hộ Quận 2 lúc 00:15:40 bằng mã PIN dự phòng để tạo log giả. Đến 06:04:12 sáng 05/12, Hoàng Bảo Ngọc mới thật sự mở cửa từ bên ngoài bằng Vân tay #01; 06:18:05 Thư rời căn hộ." }
+          { time: "03/12/2026", text: "Ban Kiểm toán trình Chủ tịch Hoàng Thế Vinh báo cáo KT-261203/TX phát hiện nâng khống 8,5 tỷ chảy về Công ty TNHH Nội thất Ánh Dương (GĐ Trần Minh Thư — trợ lý riêng của Hoàng Bảo Ngọc)." },
+          { time: "04/12 · 20:45 – 21:20", text: "Ngọc gạt sẵn chốt cửa ban công hông sau tầng 1, lái Volvo 51K-719.05 rời biệt thự, check-in online VA-219 (ghế 14A), qua ETC Định An (21:12) tới sân bay Liên Khương giao điện thoại + thẻ Mastercard ****4910 + mã PIN căn hộ Q2 cho Trần Minh Thư (14B) bay hộ." },
+          { time: "04/12 · 21:22 – 22:32", text: "Ngọc vòng xe ngược lại Đà Lạt qua đèo Mimosa (QL20 cũ) né trạm ETC Định An, để lại dấu gót bốt đế vuông cỡ 37 dính lá thông ở bậc ban công hông sau tầng 1, rồi kết nối iPad Pro (MAC A4:83:E7:2B:91:0C) vào Wi-Fi ThongXanh_5G lúc 22:32:14." },
+          { time: "04/12 · 22:50:12", text: "Ông Hoàng Thế Vinh soạn xong Trang 4 Di chúc (bảo vệ quyền lợi bà Hằng, cắt sạch 30% cổ phần của Ngọc); máy tính tự động lưu bản nháp AutoSave." },
+          { time: "04/12 · 22:54:05 – 23:09:00", text: "Ngọc dùng iPad gửi lệnh SYSTEM_REBOOT tới HUB_T2 lúc 22:54:05 (ngắt CAM-02 & mở chốt Fail-Safe 90s), đột nhập dùng chặn giấy đồng sát hại nạn nhân quanh 23:02, xé đốt Trang 4 di chúc, rồi gửi lệnh SYSTEM_REBOOT lần 2 lúc 23:07:30 để rời khỏi phòng kín." },
+          { time: "04/12 · 22:58 – 00:15", text: "Tại TP.HCM, trợ lý Thư (không biết án mạng) nhắn tin Zalo hộ lúc 22:58, chạm thẻ contactless Circle K Tân Sơn Nhất lúc 23:08:14 và mở căn hộ Quận 2 bằng Mã PIN lúc 00:15:40." },
+          { time: "04/12 · 23:18 – 05/12 · 04:52", text: "Ngọc lái xe xuyên đêm rời Đà Lạt qua QL20, dừng đổ xăng trả tiền mặt tại Petrolimex Đạ Huoai lúc 02:38:14 và qua Trạm ETC Dầu Giây lúc 04:52:18." },
+          { time: "05/12 · 06:04:12 – 06:18:05", text: "Ngọc về tới căn hộ Quận 2 mở cửa từ bên ngoài bằng Vân tay #01, nhận lại máy và thẻ từ Thư; Thư mở tay gạt rời căn hộ lúc 06:18:05." }
         ]
       }
     };
@@ -4841,9 +4844,12 @@
               saveState(); openCaseUpdateScreen(2);
             } else {
               const trap = CASE_DATA.stage2WrongTrap;
-              const errMsg = (trap && trap.suspectId === selectedObj.id)
-                ? trap.message
-                : `Chọn sai nghi phạm (${selectedObj.name})! Bị trừ 250 điểm. Hãy đối chiếu lại ngoại phạm và chứng cứ.`;
+              const perSuspectMsg = CASE_DATA.stage2WrongMessages && CASE_DATA.stage2WrongMessages[selectedObj.id];
+              const errMsg = perSuspectMsg
+                ? perSuspectMsg
+                : ((trap && trap.suspectId === selectedObj.id)
+                  ? trap.message
+                  : `Chọn sai nghi phạm (${selectedObj.name})! Bị trừ 250 điểm. Hãy đối chiếu lại ngoại phạm và chứng cứ.`);
               feedbackBox = { type: "error", text: errMsg };
               renderStage2SuspectLineup(container);
             }
