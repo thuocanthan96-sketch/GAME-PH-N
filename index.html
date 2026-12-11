@@ -2051,6 +2051,188 @@
       100% { opacity: 0; transform: scale(2.8) rotate(28deg); }
     }
 
+  
+    /* === NÂNG CẤP ĐỒ HỌA TỔNG THỂ (EDITORIAL ANALOG FILM GRAIN, LIGHTING & DEPTH) === */
+    body::after {
+      content: "";
+      position: fixed; inset: 0; z-index: 9990; pointer-events: none;
+      opacity: 0.036;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+      mix-blend-mode: overlay;
+    }
+
+    /* Chiều sâu ánh đèn bàn và khung gỗ bao quanh bảng bần */
+    #corkboard-viewport {
+      box-shadow: inset 0 0 96px rgba(10, 7, 4, 0.68), inset 0 2px 0 rgba(212, 178, 106, 0.14);
+    }
+    #corkboard-viewport::after {
+      content: "";
+      position: absolute; inset: 0; pointer-events: none; z-index: 4;
+      background: radial-gradient(ellipse 68% 58% at 50% 42%, rgba(255, 228, 172, 0.055) 0%, transparent 58%, rgba(8, 6, 4, 0.38) 100%);
+    }
+
+    /* Tăng độ nổi vật lý của bìa hồ sơ Kraft, thẻ Polaroid và thẻ tài liệu */
+    .case-folder {
+      box-shadow:
+        0 2px 0 rgba(255, 248, 232, 0.42) inset,
+        0 -2px 0 rgba(88, 66, 42, 0.34) inset,
+        0 20px 44px rgba(0, 0, 0, 0.64),
+        0 4px 10px rgba(0, 0, 0, 0.42);
+    }
+    .case-folder:hover {
+      box-shadow:
+        0 2px 0 rgba(255, 248, 232, 0.54) inset,
+        0 28px 58px rgba(0, 0, 0, 0.78),
+        0 0 0 1px rgba(212, 178, 106, 0.38);
+    }
+    .landing-hero-banner {
+      box-shadow:
+        0 24px 56px rgba(0, 0, 0, 0.78),
+        inset 0 1px 0 rgba(232, 198, 124, 0.24),
+        inset 0 -1px 0 rgba(0, 0, 0, 0.65);
+    }
+    .landing-hero-banner::before {
+      content: "";
+      position: absolute; inset: 7px; pointer-events: none; z-index: 2;
+      border: 1px solid rgba(184, 150, 80, 0.14);
+      border-radius: 2px;
+    }
+    .officer-id-card {
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.62), inset 0 1px 0 rgba(212, 178, 106, 0.22);
+    }
+    .polaroid-card {
+      box-shadow:
+        0 1px 0 rgba(255, 255, 255, 0.85) inset,
+        0 12px 24px rgba(0, 0, 0, 0.56),
+        0 3px 6px rgba(0, 0, 0, 0.38);
+    }
+    .doc-thumb-shell {
+      box-shadow:
+        0 12px 26px rgba(0, 0, 0, 0.54),
+        0 2px 6px rgba(0, 0, 0, 0.36);
+    }
+
+    /* Con dấu sáp đỏ nhỏ tinh tế trên tập hồ sơ niêm phong */
+    .sealed-pack::before {
+      content: "✦";
+      position: absolute; right: 12px; bottom: 10px;
+      width: 22px; height: 22px; border-radius: 50%;
+      background: radial-gradient(circle at 35% 32%, #C93232 0%, #8C1515 68%, #540A0A 100%);
+      color: rgba(255, 224, 210, 0.82); font-size: 10px;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.5), inset 0 1px 1px rgba(255, 190, 180, 0.35);
+      pointer-events: none;
+    }
+    .sealed-pack.tearing::before {
+      transform: scale(1.45) rotate(35deg); opacity: 0;
+      transition: transform 0.28s ease, opacity 0.24s ease;
+    }
+
+    /* Nút hành động nổi khối tinh tế */
+    .btn-main-cta, .btn-open-new-files {
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.52), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+      transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.18s ease, filter 0.16s ease;
+    }
+    .btn-main-cta:hover, .btn-open-new-files:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.65), inset 0 1px 0 rgba(255, 255, 255, 0.28);
+      filter: brightness(1.06);
+    }
+
+    /* === NÂNG CẤP HIỆU ỨNG QUÉT QUANG HỌC & ĐÓNG DẤU MỘC === */
+    .scan-ruler-side {
+      position: fixed; top: 8vh; bottom: 8vh; width: 14px; pointer-events: none; z-index: 3;
+      opacity: 0.42;
+      background-image: repeating-linear-gradient(
+        180deg,
+        rgba(212, 178, 106, 0.55) 0px, rgba(212, 178, 106, 0.55) 1px,
+        transparent 1px, transparent 10px
+      );
+    }
+    .scan-ruler-side.left { left: 18px; border-left: 1px solid rgba(212, 178, 106, 0.38); }
+    .scan-ruler-side.right { right: 18px; border-right: 1px solid rgba(212, 178, 106, 0.38); }
+
+    .scan-telemetry-top {
+      position: fixed; top: 22px; left: 50%; transform: translateX(-50%);
+      font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.26em;
+      color: rgba(212, 178, 106, 0.72); text-transform: uppercase;
+      pointer-events: none; z-index: 4;
+      display: flex; align-items: center; gap: 14px;
+    }
+    .scan-red-sweep {
+      height: 96px; margin-top: -48px;
+      background: linear-gradient(180deg,
+        transparent 0%,
+        rgba(176, 22, 22, 0.22) 28%,
+        rgba(232, 46, 46, 0.82) 48%,
+        #FF6E62 50%,
+        rgba(232, 46, 46, 0.82) 52%,
+        rgba(176, 22, 22, 0.22) 72%,
+        transparent 100%
+      );
+    }
+    #scan-overlay.scan-lock-flash::after {
+      content: "";
+      position: fixed; inset: 0; pointer-events: none; z-index: 9;
+      background: radial-gradient(circle at 50% 50%, rgba(255, 220, 190, 0.22) 0%, rgba(200, 34, 34, 0.14) 55%, transparent 100%);
+      animation: scanPeakFlash 0.18s ease-out forwards;
+    }
+    @keyframes scanPeakFlash {
+      0% { opacity: 1; }
+      100% { opacity: 0; }
+    }
+
+    .stamp-dust-ring {
+      position: absolute; width: 170px; height: 170px; border-radius: 50%;
+      border: 3px dotted rgba(235, 92, 92, 0.55);
+      pointer-events: none; opacity: 0;
+    }
+    .stamp-dust-ring.burst {
+      animation: stampDustPop 0.62s cubic-bezier(0.14, 0.88, 0.24, 1) forwards;
+    }
+    @keyframes stampDustPop {
+      0% { opacity: 0.95; transform: scale(0.45) rotate(-18deg); }
+      100% { opacity: 0; transform: scale(2.45) rotate(14deg); }
+    }
+
+    /* === HIỆU ỨNG GÕ MÁY CHỮ TRÊN MÀN HÌNH MỞ RỘNG VỤ ÁN (#screen-update) === */
+    .typewriter-cursor {
+      display: inline-block; width: 0.56em; height: 1.05em;
+      background: var(--brass); vertical-align: -0.14em; margin-left: 3px;
+      animation: twCursorBlink 0.68s steps(2, start) infinite;
+      box-shadow: 0 0 6px rgba(212, 178, 106, 0.55);
+    }
+    @keyframes twCursorBlink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .update-typewriter-zone {
+      cursor: pointer;
+    }
+    .update-skip-hint {
+      font-family: var(--font-mono); font-size: 10.5px; letter-spacing: 0.12em;
+      color: rgba(212, 178, 106, 0.65); text-transform: uppercase;
+      margin-top: -6px; margin-bottom: 14px;
+      transition: opacity 0.25s ease;
+    }
+    .update-skip-hint.done { opacity: 0; pointer-events: none; }
+    .update-packs-strip.tw-hidden {
+      opacity: 0; transform: translateY(10px); pointer-events: none;
+      transition: opacity 0.36s ease, transform 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .update-packs-strip.tw-revealed {
+      opacity: 1; transform: translateY(0); pointer-events: auto;
+      transition: opacity 0.38s ease, transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-open-new-files.tw-ready {
+      animation: btnReadyPulse 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    @keyframes btnReadyPulse {
+      0% { transform: scale(0.96); filter: brightness(0.88); }
+      55% { transform: scale(1.03); filter: brightness(1.14); }
+      100% { transform: scale(1); filter: brightness(1); }
+    }
+
   </style>
 </head>
 <body>
@@ -2095,7 +2277,7 @@
           <div class="id-kicker">THƯỢNG ÚY · ĐỘI CẢNH SÁT HÌNH SỰ</div>
           <div class="id-name-row">
             <span class="id-rank-prefix">Thượng úy</span>
-            <input type="text" id="officer-name-input" class="id-name-input" maxlength="22" value="Minh Quân" aria-label="Tên điều tra viên" />
+            <input type="text" id="officer-name-input" class="id-name-input" maxlength="22" value="Thái Minh Đạt" aria-label="Tên điều tra viên" />
           </div>
           <div class="id-code-row">
             <span>MÃ NGÀNH: <strong id="id-badge-code" style="color:var(--brass);">CSHS-402</strong></span>
@@ -2319,6 +2501,9 @@
   <!-- Lớp phủ Quét Đỏ Toàn Trang & Đóng Dấu Mộc Vật lý -->
   <div id="scan-overlay" class="hidden">
     <div class="scan-optical-grid" aria-hidden="true"></div>
+    <div class="scan-ruler-side left" aria-hidden="true"></div>
+    <div class="scan-ruler-side right" aria-hidden="true"></div>
+    <div class="scan-telemetry-top" id="scan-telemetry-top" aria-hidden="true"><span>OPTICAL VERIFY · 600 DPI</span><span>●</span><span id="scan-coord">GRID 00.0</span></div>
     <div class="scan-corner tl" aria-hidden="true"></div>
     <div class="scan-corner tr" aria-hidden="true"></div>
     <div class="scan-corner bl" aria-hidden="true"></div>
@@ -2341,6 +2526,7 @@
   <div id="stamp-result-overlay" class="hidden">
     <div class="stamp-ink-ring" id="stamp-ink-ring" aria-hidden="true"></div>
     <div class="stamp-ink-ring-2" id="stamp-ink-ring-2" aria-hidden="true"></div>
+    <div class="stamp-dust-ring" id="stamp-dust-ring" aria-hidden="true"></div>
     <div class="big-verdict-stamp" id="big-verdict-stamp">TRÙNG KHỚP</div>
     <div class="stamp-penalty-float hidden" id="stamp-penalty-float">-100 ĐIỂM</div>
   </div>
@@ -2372,7 +2558,7 @@
     <div class="modal-header">
       <div>
         <div style="font-family:var(--font-display); font-size:18px; letter-spacing:0.05em;">SỔ TAY CÔNG TÁC</div>
-        <div style="font-family:var(--font-mono); font-size:10.5px; color:var(--brass);" id="drawer-officer-label">Thượng úy Minh Quân · CSHS-402</div>
+        <div style="font-family:var(--font-mono); font-size:10.5px; color:var(--brass);" id="drawer-officer-label">Thượng úy Thái Minh Đạt · CSHS-402</div>
       </div>
       <button class="btn-ui" id="btn-close-notebook">Đóng ✕</button>
     </div>
@@ -2498,7 +2684,7 @@
             { label: "Nhiệm vụ đầu tiên", value: "Xác minh nguyên nhân tử vong & lọc ngoại phạm" }
           ]
         },
-        defaultOfficerName: "Minh Quân",
+        defaultOfficerName: "Thái Minh Đạt",
         officerAvatarImg: null,
         closedBannerTitle: "BỊ CAN LÊ HOÀNG MINH ĐÃ NHẬN TỘI — HỒ SƠ ĐÃ LƯU TRỮ",
         stage2Question: "AI LÀ HUNG THỦ ĐÃ ĐẦU ĐỘC ÔNG TRẦN VĂN HÙNG TẠI PHÒNG 402?",
@@ -2654,7 +2840,7 @@
           ]
         },
         title: "Cuốc xe cuối cùng lúc 00h15",
-        defaultOfficerName: "Trần Minh Khoa",
+        defaultOfficerName: "Thái Minh Đạt",
         officerAvatarImg: "./P9_Khoa.webp",
         closedBannerTitle: "BỊ CAN ĐẶNG HOÀNG THÁI ĐÃ NHẬN TỘI — HỒ SƠ 26/1118-TĐ ĐÃ LƯU TRỮ",
         stage2Question: "AI LÀ HUNG THỦ ĐÃ TRỰC TIẾP SÁT HẠI TÀI XẾ NGUYỄN TẤN ĐẠT TẠI ĐƯỜNG D2?",
@@ -2914,7 +3100,7 @@
       data.boardCharacters.forEach(c => { positions[c.id] = { ...c.defaultPos }; });
       data.documents.forEach(d => { positions[d.id] = { ...d.defaultPos }; });
       return {
-        officerName: data.defaultOfficerName || "Minh Quân",
+        officerName: data.defaultOfficerName || "Thái Minh Đạt",
         sfxEnabled: true,
         elapsedSeconds: 0,
         score: 1000,
@@ -3275,9 +3461,60 @@
           o.start(now + idx * 0.045); o.stop(now + 1.42);
         });
       }
+      function playTypewriterKey(isSpace = false, isPunct = false) {
+        if (!state.sfxEnabled) return;
+        const c = getCtx(); if (!c) return;
+        const now = c.currentTime;
+        const jitter = 0.92 + Math.random() * 0.18;
+        // 1) Crisp mechanical steel-hammer clack
+        const src = c.createBufferSource();
+        src.buffer = makeNoiseBuffer(c, isSpace ? 0.042 : 0.028, 2.5);
+        const flt = c.createBiquadFilter();
+        flt.type = "bandpass";
+        flt.frequency.value = (isSpace ? 1350 : (isPunct ? 3200 : 2650)) * jitter;
+        flt.Q.value = isSpace ? 1.2 : 1.9;
+        const ng = c.createGain();
+        ng.gain.setValueAtTime(isSpace ? 0.12 : 0.105, now);
+        ng.gain.exponentialRampToValueAtTime(0.001, now + (isSpace ? 0.042 : 0.028));
+        src.connect(flt).connect(ng).connect(c.destination);
+        src.start(now);
+        // 2) Woody typewriter platen body thump
+        const o = c.createOscillator(), og = c.createGain();
+        o.type = "triangle";
+        o.frequency.setValueAtTime((isSpace ? 220 : 340) * jitter, now);
+        o.frequency.exponentialRampToValueAtTime(92, now + 0.024);
+        og.gain.setValueAtTime(isSpace ? 0.085 : 0.055, now);
+        og.gain.exponentialRampToValueAtTime(0.001, now + 0.028);
+        o.connect(og).connect(c.destination);
+        o.start(now); o.stop(now + 0.032);
+      }
+      function playTypewriterBell() {
+        if (!state.sfxEnabled) return;
+        const c = getCtx(); if (!c) return;
+        const now = c.currentTime;
+        [2180, 4390].forEach((freq, idx) => {
+          const o = c.createOscillator(), g = c.createGain();
+          o.type = "sine";
+          o.frequency.setValueAtTime(freq, now);
+          g.gain.setValueAtTime(idx === 0 ? 0.055 : 0.02, now);
+          g.gain.exponentialRampToValueAtTime(0.0008, now + (idx === 0 ? 0.52 : 0.28));
+          o.connect(g).connect(c.destination);
+          o.start(now); o.stop(now + 0.55);
+        });
+      }
+      function playScanLock() {
+        if (!state.sfxEnabled) return;
+        const c = getCtx(); if (!c) return;
+        const now = c.currentTime;
+        const o = c.createOscillator(), g = c.createGain();
+        o.type = "sine"; o.frequency.setValueAtTime(880, now); o.frequency.exponentialRampToValueAtTime(1320, now + 0.08);
+        g.gain.setValueAtTime(0.06, now); g.gain.exponentialRampToValueAtTime(0.001, now + 0.11);
+        o.connect(g).connect(c.destination); o.start(now); o.stop(now + 0.12);
+      }
       return {
         playPaper, playFolderOpen, playDocOpen, playSealBreak,
         playPin, playStringPluck, playTick, playZoomClick,
+        playTypewriterKey, playTypewriterBell, playScanLock,
         playScan, playStamp, playError, playUpdateChord
       };
     })();
@@ -3359,6 +3596,10 @@
       const stampEl = document.getElementById("big-verdict-stamp");
       const ringEl = document.getElementById("stamp-ink-ring");
       const ring2El = document.getElementById("stamp-ink-ring-2");
+      const dustEl = document.getElementById("stamp-dust-ring");
+      const coordEl = document.getElementById("scan-coord");
+      let lockedChimePlayed = false;
+      scanEl.classList.remove("scan-lock-flash");
       const penEl = document.getElementById("stamp-penalty-float");
 
       document.getElementById("scan-kicker").textContent = kicker;
@@ -3381,6 +3622,12 @@
         const eased = 1 - Math.pow(1 - t, 2.2);
         const p = Math.round(eased * 100);
         if (pctEl) pctEl.textContent = `${p}%`;
+        if (coordEl) coordEl.textContent = `GRID ${String(Math.floor(p * 0.94)).padStart(2, "0")}.${(p * 7) % 10}`;
+        if (p >= 96 && !lockedChimePlayed) {
+          lockedChimePlayed = true;
+          scanEl.classList.add("scan-lock-flash");
+          AudioEngine.playScanLock();
+        }
         if (subEl) {
           const idx = p < 38 ? 0 : (p < 76 ? 1 : 2);
           subEl.textContent = scanPhases[idx];
@@ -3401,7 +3648,7 @@
         stampOverlay.classList.remove("hidden", "wrong-flash", "match-flash");
         stampEl.className = "big-verdict-stamp " + (isCorrect ? "match" : "mismatch");
         stampEl.textContent = isCorrect ? "TRÙNG KHỚP" : "KHÔNG KHỚP";
-        [ringEl, ring2El].forEach(r => {
+        [ringEl, ring2El, dustEl].forEach(r => {
           if (!r) return;
           r.classList.remove("burst");
           void r.offsetWidth;
@@ -4407,11 +4654,37 @@
       });
     }
 
+    let __updateTwTimer = null;
+    function stopUpdateTypewriter() {
+      if (__updateTwTimer) { clearTimeout(__updateTwTimer); __updateTwTimer = null; }
+    }
+
+    function tokenizeHtmlForTypewriter(rawHtml) {
+      const tokens = [];
+      let i = 0;
+      const s = String(rawHtml || "");
+      while (i < s.length) {
+        if (s[i] === "<") {
+          const end = s.indexOf(">", i);
+          if (end !== -1) { tokens.push({ type: "tag", val: s.slice(i, end + 1) }); i = end + 1; continue; }
+        }
+        if (s[i] === "&") {
+          const semi = s.indexOf(";", i);
+          if (semi !== -1 && semi - i <= 8) { tokens.push({ type: "char", val: s.slice(i, semi + 1) }); i = semi + 1; continue; }
+        }
+        tokens.push({ type: "char", val: s[i] });
+        i++;
+      }
+      return tokens;
+    }
+
     function openCaseUpdateScreen(updateNum) {
+      stopUpdateTypewriter();
       const u = CASE_DATA.caseUpdates[updateNum];
       const nextWave = updateNum + 1;
       const unlockedPacks = CASE_DATA.packs.filter(p => p.wave === nextWave);
       AudioEngine.playUpdateChord();
+      setTimeout(() => AudioEngine.playStamp(null), 220);
       showScreen("screen-update");
 
       document.getElementById("update-card-content").innerHTML = `
@@ -4424,21 +4697,121 @@
             </div>
             <div>
               <div class="update-kicker" style="margin-bottom:4px;">CẬP NHẬT VỤ ÁN · HỒ SƠ ${CASE_DATA.caseNumber} (${CASE_DATA.badgeCode})</div>
-              <div class="update-dateline" style="margin-bottom:0;">${u.dateline}</div>
+              <div class="update-dateline" id="tw-update-dateline" style="margin-bottom:0; min-height:26px;"></div>
             </div>
           </div>
         </div>
-        <div class="update-content-pad">
-          <p class="update-body briefing-para">${u.p1}</p>
-          <div class="update-callout briefing-para p2">${u.callout}</div>
-          <p class="update-body briefing-para p2">${u.p2}</p>
+        <div class="update-content-pad update-typewriter-zone" id="update-tw-zone" title="Nhấp vào khung chữ để hiện toàn bộ ngay">
+          <div class="update-skip-hint" id="tw-skip-hint">▸ ĐANG TRUYỀN ĐIỆN TÍN · BẤM VÀO KHUNG CHỮ ĐỂ HIỆN TOÀN BỘ</div>
+          <p class="update-body" id="tw-update-p1" style="min-height:24px;"></p>
+          <div class="update-callout" id="tw-update-callout" style="display:none;"></div>
+          <p class="update-body" id="tw-update-p2" style="display:none;"></p>
           ${unlockedPacks.length ? `
-            <div class="update-packs-strip">
+            <div class="update-packs-strip tw-hidden" id="tw-update-packs">
               ${unlockedPacks.map(pk => `<div class="update-pack-pill"><strong>${pk.code}</strong> <span>${pk.title} (${pk.docs.length} hồ sơ)</span></div>`).join("")}
             </div>
           ` : ""}
           <div class="update-footer"><button class="btn-open-new-files" id="btn-go-new-files">NHẬN HỒ SƠ MỚI →</button></div>
         </div>`;
+
+      const elDate = document.getElementById("tw-update-dateline");
+      const elP1 = document.getElementById("tw-update-p1");
+      const elCall = document.getElementById("tw-update-callout");
+      const elP2 = document.getElementById("tw-update-p2");
+      const elPacks = document.getElementById("tw-update-packs");
+      const elSkip = document.getElementById("tw-skip-hint");
+      const btnGo = document.getElementById("btn-go-new-files");
+      const twZone = document.getElementById("update-tw-zone");
+
+      const segments = [
+        { el: elDate, html: u.dateline, speed: 28, bellAfter: true },
+        { el: elP1, html: u.p1, speed: 21, bellAfter: false },
+        { el: elCall, html: u.callout, speed: 23, bellAfter: true },
+        { el: elP2, html: u.p2, speed: 20, bellAfter: false }
+      ];
+
+      let twFinished = false;
+      function finishAllTyping(playEndCue = false) {
+        if (twFinished) return;
+        twFinished = true;
+        stopUpdateTypewriter();
+        segments.forEach(seg => {
+          if (seg.el) {
+            seg.el.style.display = "";
+            seg.el.innerHTML = seg.html;
+          }
+        });
+        if (elSkip) elSkip.classList.add("done");
+        if (elPacks) {
+          elPacks.classList.remove("tw-hidden");
+          elPacks.classList.add("tw-revealed");
+        }
+        if (btnGo) btnGo.classList.add("tw-ready");
+        if (playEndCue) AudioEngine.playTypewriterBell();
+      }
+
+      let segIdx = 0;
+      let tokIdx = 0;
+      let builtHtml = "";
+      let tokens = tokenizeHtmlForTypewriter(segments[0].html);
+      let keySoundCounter = 0;
+
+      function stepTypewriter() {
+        if (twFinished) return;
+        const seg = segments[segIdx];
+        if (!seg) { finishAllTyping(true); return; }
+        seg.el.style.display = "";
+
+        // Flush any consecutive HTML tags instantly so tags never split
+        while (tokIdx < tokens.length && tokens[tokIdx].type === "tag") {
+          builtHtml += tokens[tokIdx].val;
+          tokIdx++;
+        }
+
+        if (tokIdx >= tokens.length) {
+          seg.el.innerHTML = seg.html;
+          if (seg.bellAfter) AudioEngine.playTypewriterBell();
+          segIdx++;
+          if (segIdx >= segments.length) {
+            __updateTwTimer = setTimeout(() => finishAllTyping(false), 180);
+            return;
+          }
+          tokens = tokenizeHtmlForTypewriter(segments[segIdx].html);
+          tokIdx = 0;
+          builtHtml = "";
+          __updateTwTimer = setTimeout(stepTypewriter, 240);
+          return;
+        }
+
+        const ch = tokens[tokIdx].val;
+        builtHtml += ch;
+        tokIdx++;
+        seg.el.innerHTML = builtHtml + '<span class="typewriter-cursor"></span>';
+
+        const isSpace = ch === " ";
+        const isPunct = ".,;:!?—-".includes(ch);
+        keySoundCounter++;
+        // Sound every non-space keystroke (or gentle cadence) so it sounds crisp & hypnotic, never harsh
+        if (!isSpace || keySoundCounter % 3 === 0) {
+          AudioEngine.playTypewriterKey(isSpace, isPunct);
+        }
+
+        let delay = seg.speed + Math.floor(Math.random() * 14);
+        if (ch === "." || ch === "!" || ch === "?") delay += 150;
+        else if (ch === "," || ch === ";" || ch === ":" || ch === "—") delay += 80;
+        __updateTwTimer = setTimeout(stepTypewriter, delay);
+      }
+
+      // Start typing slightly after the urgent stamp slams
+      __updateTwTimer = setTimeout(stepTypewriter, 380);
+
+      twZone.addEventListener("click", (e) => {
+        if (e.target.closest("button")) return;
+        if (!twFinished) {
+          AudioEngine.playPaper(false);
+          finishAllTyping(false);
+        }
+      });
 
       document.getElementById("btn-open-explain").addEventListener("click", () => {
         document.getElementById("explain-modal-title").textContent = u.explainTitle;
@@ -4446,13 +4819,15 @@
         document.getElementById("explain-modal").classList.remove("hidden");
       });
 
-      document.getElementById("btn-go-new-files").addEventListener("click", () => {
+      btnGo.addEventListener("click", () => {
+        stopUpdateTypewriter();
         showScreen("screen-board");
         const panel = document.getElementById("sealed-panel");
         panel.classList.remove("collapsed");
         document.getElementById("btn-expand-sealed").classList.add("hidden");
         renderBoard();
         panel.classList.remove("pulse-new"); void panel.offsetWidth; panel.classList.add("pulse-new");
+        AudioEngine.playFolderOpen();
         showToast(CASE_DATA.updateToasts[updateNum] || "Đã nhận tập hồ sơ mở rộng mới ở cột phải!");
       });
     }
@@ -5334,7 +5709,7 @@
       syncOfficerIdCard();
       const nameInput = document.getElementById("officer-name-input");
       nameInput.addEventListener("input", () => {
-        state.officerName = nameInput.value.trim() || CASE_DATA.defaultOfficerName || "Minh Quân";
+        state.officerName = nameInput.value.trim() || CASE_DATA.defaultOfficerName || "Thái Minh Đạt";
         saveState();
         document.getElementById("drawer-officer-label").textContent = `Thượng úy ${state.officerName} · ${CASE_DATA.badgeCode}`;
       });
