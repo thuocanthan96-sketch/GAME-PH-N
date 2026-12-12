@@ -2643,6 +2643,307 @@
       background: rgba(158, 28, 28, 0.13);
       color: #7A1212;
     }
+
+    /* === V18: TỐI ƯU TOÀN DIỆN GIAO DIỆN ĐIỆN THOẠI (MOBILE-FIRST <= 768px) === */
+    @media (max-width: 768px) {
+      html, body {
+        overflow-x: hidden;
+        -webkit-text-size-adjust: 100%;
+      }
+
+      /* 1. Sảnh Hồ Sơ (#screen-landing) */
+      #screen-landing { padding: 14px 12px 40px; }
+      .landing-top {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+        margin-bottom: 14px;
+      }
+      .id-badge {
+        width: 100%;
+        max-width: 100%;
+        justify-content: flex-start;
+      }
+      .landing-hero-banner {
+        min-height: auto;
+        margin-bottom: 24px;
+      }
+      .landing-hero-inner {
+        padding: 20px 16px;
+      }
+      .landing-title {
+        font-size: 28px !important;
+        letter-spacing: 0.08em;
+      }
+      .landing-subtitle {
+        font-size: 13px;
+        margin-top: 6px;
+      }
+      .landing-hero-stats {
+        font-size: 10px;
+        gap: 6px;
+        padding: 6px 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+      .case-shelf {
+        grid-template-columns: 1fr !important;
+        gap: 42px !important;
+        max-width: 100% !important;
+        padding: 12px 2px 24px !important;
+      }
+      .case-folder {
+        padding: 22px 18px 20px;
+        min-height: auto;
+      }
+      .folder-title { font-size: 18px; }
+      .folder-desc { font-size: 12.5px; line-height: 1.55; }
+
+      /* 2. Màn hình Giới thiệu (#screen-briefing) & Mở rộng (#screen-update) */
+      #screen-briefing, #screen-update { padding: 12px; }
+      .briefing-content-col { padding: 18px 16px; }
+      .briefing-title { font-size: 22px; }
+      .briefing-actions { flex-direction: column; gap: 10px; }
+      .briefing-actions button { width: 100%; }
+      .update-sheet { padding: 20px 16px; }
+
+      /* 3. HEADER BẢNG BẦN — GỌN SẠCH, KHÔNG BAO GIỜ BÓP CHỮ DỌC */
+      .hdr-tier-1 {
+        flex-direction: column !important;
+        align-items: stretch !important;
+        padding: 8px 10px !important;
+        gap: 6px !important;
+        height: auto !important;
+      }
+      .hdr-tier-1 > div:first-child {
+        min-width: 0;
+        width: 100%;
+      }
+      .hdr-agency {
+        font-size: 9px !important;
+        letter-spacing: 0.06em !important;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .hdr-case-title-row {
+        flex-direction: row;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 5px 6px;
+        margin-top: 2px;
+      }
+      .hdr-case-name {
+        font-size: 15px !important;
+        line-height: 1.2 !important;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        max-width: 100%;
+      }
+      .hdr-special-badges {
+        flex-wrap: wrap;
+        gap: 4px;
+      }
+      .hdr-special-badges .badge-true-crime,
+      .hdr-special-badges .badge-extreme-diff,
+      .hdr-special-badges .badge-hard-diff {
+        font-size: 8.5px !important;
+        padding: 2px 6px !important;
+        letter-spacing: 0.05em !important;
+        white-space: nowrap;
+      }
+      .hdr-special-note {
+        display: none !important;
+      }
+      .hdr-right-group {
+        width: 100% !important;
+        display: flex !important;
+        align-items: center;
+        justify-content: space-between;
+        gap: 5px !important;
+        flex-wrap: nowrap !important;
+        overflow-x: auto;
+        scrollbar-width: none;
+      }
+      .hdr-right-group::-webkit-scrollbar { display: none; }
+      .timer-pill {
+        padding: 4px 7px !important;
+        font-size: 10px !important;
+        flex-shrink: 0;
+      }
+      .score-pill {
+        padding: 4px 8px !important;
+        gap: 4px !important;
+        flex-shrink: 0;
+      }
+      .score-pill-label { font-size: 9px !important; }
+      .score-pill-num { font-size: 13px !important; }
+      .btn-hdr-tool {
+        padding: 5px 8px !important;
+        font-size: 10.5px !important;
+        white-space: nowrap;
+        flex-shrink: 0;
+      }
+      .btn-hdr-tool.btn-gear {
+        padding: 5px 9px !important;
+      }
+      .gear-menu {
+        right: 8px !important;
+        top: 96px !important;
+        z-index: 120 !important;
+      }
+
+      /* Tầng 2 & Tầng 3 siêu gọn để nhường không gian cho Bảng Bần */
+      .hdr-tier-2 {
+        padding: 4px 10px !important;
+        gap: 8px !important;
+      }
+      .stage-label { font-size: 9.5px !important; }
+      .hdr-tier-3 {
+        padding: 5px 10px !important;
+        gap: 3px !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+      }
+      .hdr-mission-kicker { font-size: 9px !important; }
+      .hdr-mission-title {
+        font-size: 11px !important;
+        line-height: 1.3 !important;
+        white-space: normal !important;
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+      }
+      .hdr-stats-row {
+        width: 100%;
+        justify-content: space-between;
+        font-size: 10px !important;
+        gap: 8px !important;
+      }
+
+      /* 4. BẢNG BẦN (#corkboard-viewport) & THANH CÔNG CỤ ĐÁY */
+      .board-hint-strip {
+        display: none !important;
+      }
+      .sealed-panel {
+        top: 8px !important;
+        right: 8px !important;
+        bottom: 64px !important;
+        width: min(290px, 84vw) !important;
+        z-index: 45 !important;
+      }
+      .sealed-panel-toggle {
+        top: 8px !important;
+        right: 8px !important;
+        padding: 6px 10px !important;
+        font-size: 10.5px !important;
+        z-index: 44 !important;
+      }
+      .bottom-left-bar {
+        left: 8px !important;
+        right: 8px !important;
+        bottom: 58px !important;
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        gap: 6px !important;
+        padding: 2px 0;
+        z-index: 36;
+      }
+      .bottom-left-bar::-webkit-scrollbar { display: none; }
+      .bottom-left-bar > * { flex-shrink: 0; }
+      .board-filter-bar {
+        flex-wrap: nowrap !important;
+        max-width: none !important;
+      }
+      .bottom-center-cta {
+        bottom: 10px !important;
+        padding: 10px 22px !important;
+        font-size: 12px !important;
+        letter-spacing: 0.1em !important;
+        max-width: calc(100vw - 24px);
+      }
+
+      /* 5. MODAL SOI TÀI LIỆU (#doc-modal) — FULL-SCREEN SẮC NÉT TRÊN ĐIỆN THOẠI */
+      .modal-backdrop { padding: 0 !important; }
+      .doc-modal-box, .doc-modal-box.split-wide {
+        width: 100vw !important;
+        max-width: 100vw !important;
+        height: 100dvh !important;
+        max-height: 100dvh !important;
+        border-radius: 0 !important;
+        border: none !important;
+      }
+      .doc-modal-hdr {
+        padding: 8px 10px !important;
+        flex-wrap: wrap;
+        gap: 6px;
+      }
+      .doc-modal-title {
+        font-size: 12.5px !important;
+        flex: 1 1 100%;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .doc-modal-actions {
+        width: 100%;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 5px;
+      }
+      .doc-modal-actions .btn-ui {
+        padding: 5px 8px !important;
+        font-size: 10.5px !important;
+      }
+      .img-doc-toolbar {
+        padding: 6px 8px !important;
+        gap: 6px !important;
+        flex-direction: column;
+        align-items: stretch;
+      }
+      .img-doc-nav, .img-doc-zoom-group {
+        display: flex;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        scrollbar-width: none;
+        gap: 4px;
+        align-items: center;
+      }
+      .img-doc-nav::-webkit-scrollbar, .img-doc-zoom-group::-webkit-scrollbar { display: none; }
+      .img-doc-nav > *, .img-doc-zoom-group > * { flex-shrink: 0; }
+      .img-doc-hint-bar { display: none !important; }
+      .split-grid {
+        grid-template-columns: 1fr !important;
+      }
+
+      /* 6. CHẶNG 1, 2, 3 & SỔ TAY TRÊN ĐIỆN THOẠI */
+      .mission-center { padding: 16px 12px 32px !important; }
+      .mission-question { font-size: 16px !important; line-height: 1.4 !important; }
+      .choice-btn { padding: 12px !important; font-size: 13px !important; }
+      .suspect-lineup, .suspect-lineup.grid-6 {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 10px !important;
+        max-width: 100% !important;
+      }
+      .confront-dock {
+        padding: 10px 10px 12px !important;
+      }
+      .confront-quote { font-size: 12.5px !important; }
+      .confront-main-row {
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 8px !important;
+      }
+      .dock-dropzone { width: 100% !important; min-height: 52px !important; }
+      .notebook-drawer {
+        width: min(340px, 92vw) !important;
+      }
+    }
   </style>
 </head>
 <body>
@@ -4042,7 +4343,13 @@
       splitRightDocId = null;
       splitViewActive = false;
       clearLinkingState();
-      panX = 24; panY = 14; zoom = caseId === "case-01" ? 0.94 : 0.84;
+      const isMob = window.innerWidth <= 768;
+      panX = isMob ? 8 : 24; panY = isMob ? 10 : 14;
+      zoom = isMob ? 0.50 : (caseId === "case-01" ? 0.94 : 0.84);
+      if (isMob) {
+        const sp = document.getElementById("sealed-panel");
+        if (sp) sp.classList.add("collapsed");
+      }
       syncOfficerIdCard();
       syncHeaderAndBadges();
       if (AudioEngine.isAmbienceActive()) AudioEngine.startAmbience(caseId);
@@ -5452,6 +5759,7 @@
       const bottomLeft = document.getElementById("bottom-left-bar");
       const world = document.getElementById("corkboard-world");
 
+      bottomLeft.style.display = "";
       if (state.currentStage !== 3 || !state.confrontOpen || state.caseClosed) {
         dock.classList.add("hidden"); bottomLeft.style.bottom = "16px"; world.style.paddingBottom = "0px"; return;
       }
@@ -5470,7 +5778,15 @@
         return;
       }
 
-      dock.classList.remove("collapsed"); bottomLeft.style.bottom = "210px"; world.style.paddingBottom = "280px";
+      dock.classList.remove("collapsed");
+      if (window.innerWidth <= 768) {
+        bottomLeft.style.display = "none";
+        world.style.paddingBottom = "320px";
+      } else {
+        bottomLeft.style.display = "";
+        bottomLeft.style.bottom = "210px";
+        world.style.paddingBottom = "280px";
+      }
       const turn = CASE_DATA.confrontTurns[state.confrontIndex];
       const placedDoc = confrontPlacedDocId ? CASE_DATA.documents.find(d => d.id === confrontPlacedDocId) : null;
       const isUnreadPlaced = placedDoc && !state.readDocs.includes(placedDoc.id);
@@ -7150,6 +7466,29 @@
 
       // Pan & Cursor-Anchored Zoom trên Bảng Bần
       const viewport = document.getElementById("corkboard-viewport");
+      // Hỗ trợ chụm 2 ngón (pinch-to-zoom) mượt trên điện thoại
+      let pinchStartDist = 0, pinchStartZoom = 1;
+      viewport.addEventListener("touchstart", (e) => {
+        if (e.touches.length === 2) {
+          pinchStartDist = Math.hypot(
+            e.touches[0].clientX - e.touches[1].clientX,
+            e.touches[0].clientY - e.touches[1].clientY
+          );
+          pinchStartZoom = zoom;
+        }
+      }, { passive: true });
+      viewport.addEventListener("touchmove", (e) => {
+        if (e.touches.length === 2 && pinchStartDist > 10) {
+          e.preventDefault();
+          const dist = Math.hypot(
+            e.touches[0].clientX - e.touches[1].clientX,
+            e.touches[0].clientY - e.touches[1].clientY
+          );
+          zoom = Math.min(1.8, Math.max(0.32, +(pinchStartZoom * (dist / pinchStartDist)).toFixed(3)));
+          applyWorldTransform();
+        }
+      }, { passive: false });
+
       viewport.addEventListener("wheel", (e) => {
         if (e.target.closest(".sealed-panel") || e.target.closest(".confront-dock")) return;
         e.preventDefault();
