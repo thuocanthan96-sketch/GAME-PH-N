@@ -4011,6 +4011,1094 @@
         max-width: 260px;
       }
     }
+
+    /* =========================================================================
+       V29: PHẢN ỨNG TÂM LÝ CHẶNG 3 & GIAO DIỆN MOBILE-FIRST (<= 768PX)
+       ========================================================================= */
+    .confront-dock:not(.collapsed) {
+      background:
+        radial-gradient(ellipse 68% 95% at 24% -10%, rgba(196, 214, 232, 0.13) 0%, rgba(20, 19, 18, 0.96) 56%, #0D0C0B 100%) !important;
+      border-top: 2px solid rgba(168, 28, 28, 0.72) !important;
+      box-shadow: 0 -18px 42px rgba(0, 0, 0, 0.78), inset 0 1px 0 rgba(255, 255, 255, 0.06) !important;
+    }
+    .confront-dock.interrogation-flash {
+      animation: interrogationFlash 0.65s ease-out;
+    }
+    @keyframes interrogationFlash {
+      0% { box-shadow: 0 -18px 42px rgba(0,0,0,0.78), inset 0 0 90px rgba(210, 230, 255, 0.42); }
+      35% { box-shadow: 0 -18px 42px rgba(168,28,28,0.45), inset 0 0 65px rgba(168, 28, 28, 0.34); }
+      100% { box-shadow: 0 -18px 42px rgba(0,0,0,0.78), inset 0 1px 0 rgba(255, 255, 255, 0.06); }
+    }
+
+    .dock-polaroid.suspect-smug-anim {
+      animation: suspectSmug 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    @keyframes suspectSmug {
+      0% { transform: rotate(-1.5deg) scale(1); }
+      35% { transform: rotate(2.4deg) scale(1.04); filter: brightness(1.08); }
+      100% { transform: rotate(-1.5deg) scale(1); }
+    }
+    .dock-polaroid.suspect-shaken-anim {
+      animation: suspectShaken 0.58s cubic-bezier(0.36, 0.07, 0.19, 0.97);
+    }
+    @keyframes suspectShaken {
+      0%, 100% { transform: translateX(0) rotate(-1.5deg); }
+      15% { transform: translateX(-7px) rotate(-4deg); filter: contrast(1.22) saturate(0.75); }
+      32% { transform: translateX(7px) rotate(2.5deg); filter: contrast(1.25) saturate(0.7); }
+      48% { transform: translateX(-5px) rotate(-3deg); }
+      65% { transform: translateX(4px) rotate(1.5deg); }
+      82% { transform: translateX(-2px) rotate(-1.5deg); }
+    }
+
+    .dock-psych-wrap {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 5px 0 7px;
+      padding: 6px 10px;
+      background: rgba(10, 9, 9, 0.72);
+      border: 1px solid rgba(184, 150, 80, 0.22);
+      border-radius: 3px;
+    }
+    .dock-psych-badge {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      padding: 2px 7px;
+      border-radius: 2px;
+      white-space: nowrap;
+      text-transform: uppercase;
+    }
+    .dock-psych-badge.psych-calm {
+      color: #8FD4A8;
+      background: rgba(56, 128, 86, 0.22);
+      border: 1px solid rgba(111, 209, 149, 0.35);
+    }
+    .dock-psych-badge.psych-uneasy {
+      color: #EBC16B;
+      background: rgba(184, 134, 42, 0.22);
+      border: 1px solid rgba(216, 166, 78, 0.4);
+    }
+    .dock-psych-badge.psych-tense {
+      color: #F2946B;
+      background: rgba(196, 86, 38, 0.24);
+      border: 1px solid rgba(224, 109, 67, 0.45);
+    }
+    .dock-psych-badge.psych-broken {
+      color: #FF8F8F;
+      background: rgba(168, 28, 28, 0.32);
+      border: 1px solid rgba(232, 74, 74, 0.6);
+      animation: psychPulse 1.3s ease-in-out infinite;
+    }
+    @keyframes psychPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(232, 74, 74, 0.35); }
+      50% { box-shadow: 0 0 0 5px rgba(232, 74, 74, 0); }
+    }
+    .dock-psych-meter {
+      flex: 1;
+      min-width: 72px;
+      height: 6px;
+      background: rgba(255, 255, 255, 0.09);
+      border-radius: 99px;
+      overflow: hidden;
+    }
+    .dock-psych-fill {
+      height: 100%;
+      border-radius: 99px;
+      transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.4s ease;
+    }
+    .dock-psych-pct {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      color: var(--text-dim);
+      white-space: nowrap;
+    }
+
+    .dock-reaction-bubble {
+      margin-top: 8px;
+      padding: 8px 12px;
+      border-radius: 3px;
+      font-size: 13px;
+      line-height: 1.48;
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      animation: reactionPop 0.28s ease-out;
+    }
+    @keyframes reactionPop {
+      from { opacity: 0; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .dock-reaction-bubble.smug {
+      background: rgba(184, 150, 80, 0.12);
+      border: 1px solid rgba(184, 150, 80, 0.42);
+      color: #EFE4CE;
+    }
+    .dock-reaction-bubble.shaken {
+      background: rgba(168, 28, 28, 0.22);
+      border: 1px solid rgba(232, 74, 74, 0.58);
+      color: #FFE4E4;
+    }
+    .dock-reaction-speaker {
+      font-family: var(--font-mono);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--brass);
+      margin-bottom: 2px;
+    }
+    .dock-reaction-bubble.shaken .dock-reaction-speaker {
+      color: #FF8F8F;
+    }
+
+    /* Mobile Case Deck & Bottom Nav (hidden on desktop) */
+    .mobile-case-deck,
+    .mobile-bottom-nav {
+      display: none;
+    }
+
+    @media (max-width: 768px) {
+      /* Compact mobile header so more room is available for investigation */
+      .hdr-tier-1 {
+        padding: 8px 10px !important;
+        gap: 6px !important;
+      }
+      .hdr-agency {
+        font-size: 9px !important;
+        letter-spacing: 0.04em !important;
+      }
+      .hdr-case-name {
+        font-size: 14px !important;
+        line-height: 1.25 !important;
+      }
+      .hdr-special-note {
+        display: none !important;
+      }
+      .hdr-right-group {
+        gap: 5px !important;
+      }
+      .timer-pill {
+        font-size: 11px !important;
+        padding: 4px 7px !important;
+      }
+      .score-pill {
+        padding: 3px 8px !important;
+      }
+      .score-pill-label {
+        display: none !important;
+      }
+      #btn-open-notebook {
+        display: none !important;
+      }
+      .btn-hdr-tool.btn-gear {
+        min-width: 40px;
+        min-height: 40px;
+        font-size: 17px;
+      }
+      .hdr-tier-2 {
+        padding: 4px 10px !important;
+        gap: 6px !important;
+      }
+      .stage-label {
+        font-size: 9px !important;
+      }
+      .hdr-tier-3 {
+        padding: 7px 10px !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 4px !important;
+      }
+      .mission-banner-kicker {
+        font-size: 9px !important;
+      }
+      .mission-banner-title {
+        font-size: 12px !important;
+        line-height: 1.3 !important;
+      }
+      .hdr-stats-row {
+        width: 100%;
+        justify-content: space-between !important;
+        font-size: 10px !important;
+        gap: 8px !important;
+      }
+
+      /* Mobile Case Deck Layer */
+      #screen-board.mobile-deck-active .mobile-case-deck {
+        display: block;
+        position: absolute;
+        inset: 0;
+        z-index: 26;
+        overflow-y: auto;
+        -webkit-overflow-scrolling: touch;
+        background:
+          radial-gradient(circle at 50% 0%, rgba(184, 150, 80, 0.07) 0%, rgba(20, 19, 18, 0.98) 55%, #11100F 100%);
+        padding: 12px 12px 138px;
+      }
+      #screen-board.mobile-deck-active .corkboard-world,
+      #screen-board.mobile-deck-active .corkboard-hint,
+      #screen-board.mobile-deck-active .sealed-panel,
+      #screen-board.mobile-deck-active .sealed-panel-toggle,
+      #screen-board.mobile-deck-active .bottom-left-bar {
+        display: none !important;
+      }
+
+      /* When user switches to Corkboard mode on mobile, keep bottom-left controls above nav */
+      #screen-board:not(.mobile-deck-active) .bottom-left-bar {
+        bottom: 66px !important;
+        left: 8px !important;
+        transform: scale(0.92);
+        transform-origin: bottom left;
+      }
+      #screen-board:not(.mobile-deck-active) .corkboard-hint {
+        display: none !important;
+      }
+      #screen-board:not(.mobile-deck-active) .sealed-panel-toggle {
+        top: 10px !important;
+        right: 8px !important;
+        min-height: 40px;
+      }
+
+      /* Mobile Bottom Nav Bar */
+      .mobile-bottom-nav {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 62;
+        background: rgba(16, 15, 14, 0.98);
+        border-top: 1px solid rgba(184, 150, 80, 0.32);
+        padding: 4px 4px calc(4px + env(safe-area-inset-bottom, 0px));
+        box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.65);
+      }
+      .mob-nav-btn {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 3px;
+        min-height: 48px;
+        background: transparent;
+        border: none;
+        color: var(--text-dim);
+        font-family: var(--font-mono);
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.03em;
+        border-radius: 6px;
+        cursor: pointer;
+        -webkit-tap-highlight-color: transparent;
+      }
+      .mob-nav-btn .mob-nav-ico {
+        font-size: 16px;
+        line-height: 1;
+      }
+      .mob-nav-btn.active {
+        color: #F0D9A0;
+        background: rgba(184, 150, 80, 0.14);
+      }
+      .mob-nav-badge {
+        position: absolute;
+        top: 4px;
+        right: calc(50% - 22px);
+        min-width: 17px;
+        height: 17px;
+        padding: 0 4px;
+        border-radius: 99px;
+        background: var(--crimson);
+        color: #FFF;
+        font-size: 9px;
+        font-weight: 700;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .mob-nav-badge.muted {
+        background: rgba(184, 150, 80, 0.35);
+        color: #F5E6C4;
+      }
+
+      /* Mobile Case Deck Cards */
+      .mob-section-hdr {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        font-family: var(--font-mono);
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.07em;
+        color: var(--brass);
+        text-transform: uppercase;
+        margin: 12px 2px 8px;
+      }
+      .mob-section-hdr:first-child { margin-top: 2px; }
+      .mob-section-hdr.victim-hdr { color: #F08A8A; }
+
+      .mob-sealed-card {
+        width: 100%;
+        text-align: left;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 13px 14px;
+        margin-bottom: 9px;
+        border-radius: 6px;
+        background: linear-gradient(135deg, #3A2E21 0%, #271F17 100%);
+        border: 1.5px dashed rgba(216, 178, 102, 0.62);
+        color: #F4E7CC;
+        box-shadow: 0 6px 16px rgba(0, 0, 0, 0.38);
+        cursor: pointer;
+        min-height: 62px;
+      }
+      .mob-sealed-card:active { transform: scale(0.985); }
+      .mob-sealed-title {
+        font-family: var(--font-serif);
+        font-size: 15px;
+        font-weight: 700;
+        color: #F8ECCE;
+      }
+      .mob-sealed-sub {
+        font-size: 12px;
+        color: #CBBBA0;
+        margin-top: 2px;
+      }
+      .mob-sealed-cta {
+        flex-shrink: 0;
+        padding: 7px 10px;
+        border-radius: 4px;
+        background: var(--crimson);
+        color: #FFF;
+        font-family: var(--font-mono);
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.05em;
+      }
+
+      .mob-doc-card {
+        width: 100%;
+        text-align: left;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 12px 13px;
+        margin-bottom: 8px;
+        border-radius: 6px;
+        background: rgba(31, 29, 27, 0.94);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-left: 3px solid var(--brass);
+        color: var(--text-primary);
+        min-height: 58px;
+        cursor: pointer;
+      }
+      .mob-doc-card.unread {
+        border-left-color: #D94545;
+        background: rgba(42, 28, 26, 0.94);
+      }
+      .mob-doc-card:active { transform: scale(0.985); }
+      .mob-doc-title {
+        font-size: 14px;
+        font-weight: 600;
+        color: #F2ECE1;
+        line-height: 1.32;
+      }
+      .mob-doc-meta {
+        font-size: 11px;
+        color: var(--text-dim);
+        margin-top: 3px;
+      }
+      .mob-doc-status {
+        flex-shrink: 0;
+        font-family: var(--font-mono);
+        font-size: 10px;
+        font-weight: 700;
+        padding: 4px 7px;
+        border-radius: 3px;
+      }
+      .mob-doc-status.unread {
+        background: rgba(168, 28, 28, 0.28);
+        color: #FF9C9C;
+        border: 1px solid rgba(217, 69, 69, 0.45);
+      }
+      .mob-doc-status.read {
+        background: rgba(88, 168, 118, 0.16);
+        color: #88D4A4;
+        border: 1px solid rgba(111, 209, 149, 0.28);
+      }
+
+      .mob-char-card {
+        width: 100%;
+        text-align: left;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 10px 12px;
+        margin-bottom: 8px;
+        border-radius: 6px;
+        background: rgba(30, 28, 26, 0.95);
+        border: 1px solid rgba(255, 255, 255, 0.09);
+        color: var(--text-primary);
+        min-height: 68px;
+        cursor: pointer;
+      }
+      .mob-char-card.victim-card {
+        border-color: rgba(196, 48, 48, 0.55);
+        background: rgba(46, 22, 22, 0.92);
+      }
+      .mob-char-card:active { transform: scale(0.985); }
+      .mob-char-avatar {
+        width: 50px;
+        height: 50px;
+        border-radius: 4px;
+        overflow: hidden;
+        flex-shrink: 0;
+        background: #141312;
+        border: 1px solid rgba(184, 150, 80, 0.35);
+      }
+      .mob-char-avatar img,
+      .mob-char-avatar svg {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+      .mob-char-name {
+        font-family: var(--font-serif);
+        font-size: 15px;
+        font-weight: 700;
+        color: #F4EDE0;
+      }
+      .mob-char-role {
+        font-family: var(--font-mono);
+        font-size: 10px;
+        color: var(--brass);
+        margin-top: 2px;
+      }
+      .mob-char-card.victim-card .mob-char-role {
+        color: #FF9494;
+      }
+      .mob-char-sub {
+        font-size: 12px;
+        color: var(--text-dim);
+        margin-top: 2px;
+      }
+
+      /* Floating Primary CTA cleanly above mobile bottom nav */
+      .bottom-center-cta {
+        bottom: 68px !important;
+        z-index: 55 !important;
+        min-height: 46px !important;
+        padding: 11px 22px !important;
+        font-size: 13px !important;
+        box-shadow: 0 8px 24px rgba(0, 0, 0, 0.68) !important;
+      }
+      #screen-board.stage3-dock-open .bottom-center-cta {
+        display: none !important;
+      }
+
+      /* Full-screen Touch Document Viewer */
+      #doc-modal .modal-shell {
+        width: 100vw !important;
+        max-width: 100vw !important;
+        height: 100dvh !important;
+        max-height: 100dvh !important;
+        border-radius: 0 !important;
+        margin: 0 !important;
+      }
+      #doc-modal .modal-header {
+        padding: 10px 12px !important;
+      }
+      #doc-modal .modal-close-btn,
+      #char-modal .modal-close-btn,
+      #picker-modal .modal-close-btn {
+        min-width: 44px !important;
+        min-height: 44px !important;
+        font-size: 18px !important;
+      }
+      #btn-toggle-split {
+        display: none !important;
+      }
+      .img-viewer-toolbar {
+        padding: 8px 8px !important;
+        gap: 6px !important;
+        flex-wrap: wrap !important;
+      }
+      .img-viewer-toolbar .btn-ui,
+      .img-viewer-toolbar button {
+        min-height: 40px !important;
+        min-width: 40px !important;
+        padding: 6px 10px !important;
+        font-size: 12px !important;
+      }
+      .img-doc-stage {
+        -webkit-overflow-scrolling: touch !important;
+        touch-action: pan-x pan-y !important;
+      }
+
+      /* Stage 3 Confrontation Dock on Mobile: One-Handed Stacked Sheet */
+      .confront-dock {
+        bottom: 58px !important;
+        left: 0 !important;
+        right: 0 !important;
+        z-index: 65 !important;
+        padding: 10px 12px 12px !important;
+        max-height: calc(100dvh - 122px) !important;
+        overflow-y: auto !important;
+        -webkit-overflow-scrolling: touch;
+      }
+      .confront-dock.collapsed {
+        padding: 8px 12px !important;
+      }
+      .confront-dock-top-right {
+        position: static !important;
+        display: flex !important;
+        justify-content: flex-end !important;
+        gap: 6px !important;
+        margin-bottom: 8px !important;
+      }
+      .btn-dock-collapse {
+        min-height: 36px !important;
+        padding: 6px 10px !important;
+        font-size: 11px !important;
+      }
+      .confront-main-row {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: 10px !important;
+        align-items: stretch !important;
+      }
+      .dock-polaroid {
+        width: 100% !important;
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        gap: 10px !important;
+        padding: 7px 10px !important;
+        transform: none !important;
+      }
+      .dock-polaroid .paperclip-svg {
+        display: none !important;
+      }
+      .dock-polaroid-photo {
+        width: 52px !important;
+        height: 52px !important;
+        flex-shrink: 0 !important;
+        border-radius: 3px !important;
+      }
+      .dock-polaroid-tag {
+        text-align: left !important;
+        margin-top: 0 !important;
+        font-size: 13px !important;
+      }
+      .dock-arrow-col {
+        display: none !important;
+      }
+      .dock-quote {
+        font-size: 13.5px !important;
+        line-height: 1.48 !important;
+      }
+      .dock-dropzone {
+        width: 100% !important;
+        min-height: 54px !important;
+        padding: 10px 12px !important;
+      }
+      .btn-refute-seal {
+        width: 100% !important;
+        height: 48px !important;
+        border-radius: 6px !important;
+        font-size: 14px !important;
+        letter-spacing: 0.08em !important;
+      }
+      .btn-refute-seal br {
+        display: none !important;
+      }
+
+      /* Stage 1 & Stage 2 One-Handed Ergonomics */
+      .interrogate-container {
+        padding: 14px 12px 36px !important;
+      }
+      .choice-card,
+      .suspect-card {
+        min-height: 54px !important;
+      }
+      .dual-role-slots {
+        grid-template-columns: 1fr !important;
+      }
+      .picker-doc-item {
+        min-height: 54px !important;
+        padding: 12px !important;
+      }
+    }
+
+
+    /* =========================================================================
+       V30: SỬA KÉO BẢNG BẦN MƯỢT TRÊN MOBILE, SỔ TAY & CHỐNG CẮT HEADER
+       ========================================================================= */
+    @media (max-width: 768px) {
+      /* Fix right-edge clipping on hdr-tier-3 stats */
+      .hdr-stats-row {
+        display: grid !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+        width: 100% !important;
+        gap: 4px !important;
+        font-size: 9.5px !important;
+      }
+      .hdr-stats-row > div {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      /* Prevent browser scroll/pull-to-refresh from hijacking Corkboard touch pan */
+      #screen-board:not(.mobile-deck-active) #corkboard-viewport {
+        touch-action: none !important;
+        overscroll-behavior: none !important;
+      }
+      #screen-board:not(.mobile-deck-active) .corkboard-world {
+        will-change: transform;
+      }
+
+      /* Move Corkboard utility bar to clean top strip so it NEVER collides with bottom CTA */
+      #screen-board:not(.mobile-deck-active) .bottom-left-bar {
+        top: 8px !important;
+        left: 8px !important;
+        right: 8px !important;
+        bottom: auto !important;
+        transform: none !important;
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        align-items: center !important;
+        gap: 6px !important;
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch;
+        padding: 4px 6px !important;
+        background: rgba(18, 17, 16, 0.88) !important;
+        border: 1px solid rgba(184, 150, 80, 0.28) !important;
+        border-radius: 6px !important;
+        backdrop-filter: blur(6px);
+        z-index: 45 !important;
+      }
+      #screen-board:not(.mobile-deck-active) .bottom-left-bar .zoom-dock,
+      #screen-board:not(.mobile-deck-active) .bottom-left-bar .btn-wire-mode,
+      #screen-board:not(.mobile-deck-active) .bottom-left-bar .btn-sticky-mini {
+        flex-shrink: 0 !important;
+        min-height: 36px !important;
+      }
+      #screen-board:not(.mobile-deck-active) .sealed-panel-toggle {
+        top: 56px !important;
+        right: 8px !important;
+        z-index: 44 !important;
+      }
+
+      /* Full-screen Doc Modal (.modal-box) on mobile */
+      #doc-modal {
+        padding: 0 !important;
+      }
+      #doc-modal .modal-box {
+        width: 100vw !important;
+        max-width: 100vw !important;
+        height: 100dvh !important;
+        max-height: 100dvh !important;
+        border-radius: 0 !important;
+        margin: 0 !important;
+      }
+      #doc-modal .modal-header {
+        padding: 8px 10px !important;
+        gap: 6px !important;
+      }
+      #doc-modal .doc-hdr-sub {
+        display: none !important;
+      }
+
+      /* Notebook Drawer: full-width above bottom nav with comfortable touch form */
+      .drawer-backdrop {
+        z-index: 90 !important;
+      }
+      .notebook-drawer {
+        width: 100vw !important;
+        max-width: 100vw !important;
+        height: 100dvh !important;
+        z-index: 95 !important;
+      }
+      .notebook-drawer .modal-header {
+        padding: 12px 14px !important;
+      }
+      #btn-close-notebook {
+        min-width: 44px !important;
+        min-height: 44px !important;
+        padding: 8px 14px !important;
+      }
+      #notebook-add-form {
+        padding: 10px 12px calc(12px + env(safe-area-inset-bottom, 0px)) !important;
+      }
+      #notebook-new-input {
+        min-height: 44px !important;
+        font-size: 15px !important;
+      }
+      #notebook-add-form button[type="submit"] {
+        min-height: 44px !important;
+        padding: 0 16px !important;
+      }
+    }
+
+
+    /* =========================================================================
+       V31: SIÊU GỌN HEADER MOBILE (<= 768PX) ĐỂ TỐI ĐA KHÔNG GIAN CHƠI
+       ========================================================================= */
+    @media (max-width: 768px) {
+      .hdr-tier-1 {
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        align-items: center !important;
+        justify-content: space-between !important;
+        padding: 5px 8px !important;
+        gap: 6px !important;
+        min-height: 0 !important;
+      }
+      .hdr-tier-1 > div:first-child {
+        flex: 1 1 auto !important;
+        min-width: 0 !important;
+      }
+      .hdr-agency,
+      .hdr-special-badges,
+      .hdr-special-note {
+        display: none !important;
+      }
+      .hdr-case-title-row {
+        display: block !important;
+        margin: 0 !important;
+      }
+      .hdr-case-name {
+        font-size: 12.5px !important;
+        line-height: 1.2 !important;
+        white-space: nowrap !important;
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
+        margin: 0 !important;
+      }
+      .hdr-right-group {
+        flex: 0 0 auto !important;
+        display: flex !important;
+        flex-direction: row !important;
+        flex-wrap: nowrap !important;
+        align-items: center !important;
+        gap: 4px !important;
+        margin: 0 !important;
+        width: auto !important;
+      }
+      .timer-pill {
+        font-size: 10.5px !important;
+        padding: 3px 6px !important;
+        min-height: 0 !important;
+        line-height: 1.1 !important;
+      }
+      .score-pill {
+        padding: 3px 7px !important;
+        min-height: 0 !important;
+        line-height: 1.1 !important;
+      }
+      .score-pill-num {
+        font-size: 12px !important;
+      }
+      .btn-hdr-tool.btn-gear {
+        min-width: 30px !important;
+        width: 30px !important;
+        min-height: 30px !important;
+        height: 30px !important;
+        padding: 0 !important;
+        font-size: 14px !important;
+      }
+
+      /* Tầng 2: thanh tiến độ 3 chặng siêu mảnh */
+      .hdr-tier-2 {
+        padding: 2px 8px 3px !important;
+        gap: 5px !important;
+      }
+      .stage-col {
+        gap: 2px !important;
+      }
+      .stage-label {
+        font-size: 8.5px !important;
+        line-height: 1.1 !important;
+        margin-bottom: 1px !important;
+      }
+      .stage-bar {
+        height: 2.5px !important;
+      }
+
+      /* Tầng 3: Lệnh giao 1 dòng + Thông số gọn không bị cắt số */
+      .hdr-tier-3 {
+        padding: 4px 8px 5px !important;
+        gap: 3px !important;
+      }
+      .mission-banner {
+        width: 100% !important;
+        padding: 3px 7px !important;
+        margin: 0 !important;
+      }
+      .mission-banner-kicker {
+        display: none !important;
+      }
+      .mission-banner-title {
+        font-size: 11px !important;
+        line-height: 1.25 !important;
+        white-space: nowrap !important;
+        overflow: hidden !important;
+        text-overflow: ellipsis !important;
+      }
+      .hdr-stats-row {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+        width: 100% !important;
+        gap: 6px !important;
+        font-size: 9px !important;
+        line-height: 1.15 !important;
+      }
+      .hdr-stats-row > div {
+        flex: 0 1 auto !important;
+        overflow: visible !important;
+        text-overflow: clip !important;
+        white-space: nowrap !important;
+      }
+      .hdr-stat-val {
+        font-size: 10.5px !important;
+        margin-left: 2px !important;
+      }
+    }
+
+
+    /* =========================================================================
+       V32: NÂNG CẤP ÁNH SÁNG & CHIỀU SÂU NOIR TOÀN WEB (LIGHTING & DEPTH)
+       ========================================================================= */
+    :root {
+      --noir-shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.52), 0 1px 2px rgba(0, 0, 0, 0.68);
+      --noir-shadow-md: 0 10px 26px rgba(0, 0, 0, 0.64), 0 3px 8px rgba(0, 0, 0, 0.55);
+      --noir-shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.84), 0 6px 18px rgba(0, 0, 0, 0.68);
+      --noir-rim-warm: inset 0 1px 0 rgba(255, 232, 186, 0.09);
+      --noir-rim-brass: inset 0 1px 0 rgba(212, 174, 102, 0.18);
+    }
+
+    /* 1. Không khí tối sâu & hạt phim tinh tế toàn cục */
+    body {
+      background-color: #0C0B0A !important;
+    }
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 200;
+      opacity: 0.032;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+    }
+
+    /* 2. Sảnh Hồ Sơ & Màn hình Khởi động: ánh đèn bàn rọi từ trên xuống + viền tối sâu */
+    #screen-lobby,
+    #screen-brief {
+      background-color: #0D0C0B !important;
+      background-image:
+        radial-gradient(ellipse 72% 44% at 50% -4%, rgba(212, 168, 96, 0.14) 0%, rgba(120, 86, 44, 0.05) 42%, transparent 72%),
+        radial-gradient(ellipse 95% 85% at 50% 50%, transparent 45%, rgba(4, 3, 3, 0.78) 100%) !important;
+    }
+    .case-card,
+    .shelf-card {
+      box-shadow: var(--noir-shadow-md), var(--noir-rim-warm) !important;
+      border-color: rgba(184, 150, 80, 0.22) !important;
+      transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s ease, border-color 0.24s ease !important;
+    }
+    .case-card:hover,
+    .shelf-card:hover {
+      transform: translateY(-4px) !important;
+      border-color: rgba(216, 178, 104, 0.54) !important;
+      box-shadow:
+        0 20px 44px rgba(0, 0, 0, 0.78),
+        0 0 26px rgba(184, 150, 80, 0.11),
+        var(--noir-rim-brass) !important;
+    }
+
+    /* 3. Thanh Header phân tầng có chiều sâu nổi trên bàn làm việc */
+    .hdr-tier-1 {
+      background: linear-gradient(180deg, #171513 0%, #100F0E 100%) !important;
+      border-bottom: 1px solid rgba(184, 150, 80, 0.18) !important;
+      box-shadow: inset 0 1px 0 rgba(255, 232, 188, 0.06);
+    }
+    .hdr-tier-2 {
+      background: #0E0D0C !important;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+    }
+    .hdr-tier-3 {
+      background: linear-gradient(180deg, #141210 0%, #0E0D0C 100%) !important;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.58) !important;
+      position: relative;
+      z-index: 36;
+    }
+
+    /* 4. Bảng Bần: Đèn bàn tối ấm (Dim Desk Lamp), Vignette sâu & Bóng đổ vật lý cho từng lớp giấy */
+    .corkboard-lighting-overlay {
+      background:
+        radial-gradient(ellipse 62% 52% at 50% 4%, rgba(255, 220, 148, 0.22) 0%, rgba(212, 156, 78, 0.07) 42%, transparent 70%),
+        radial-gradient(ellipse 84% 78% at 50% 48%, transparent 38%, rgba(10, 5, 2, 0.74) 100%) !important;
+      box-shadow:
+        inset 0 18px 34px -10px rgba(0, 0, 0, 0.72),
+        inset 0 0 56px 14px rgba(10, 5, 2, 0.82) !important;
+    }
+
+    /* Chiều sâu vật lý cho ảnh Polaroid, Tài liệu & Giấy nhớ trên bảng bần */
+    .polaroid-card {
+      box-shadow:
+        0 2px 4px rgba(0, 0, 0, 0.52),
+        0 12px 24px rgba(0, 0, 0, 0.58),
+        0 22px 36px rgba(0, 0, 0, 0.32),
+        inset 0 1px 0 rgba(255, 255, 255, 0.55) !important;
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease !important;
+    }
+    .doc-thumb-card .thumb-paper,
+    .doc-thumb-card .thumb-photo,
+    .doc-thumb-card .thumb-phone,
+    .doc-thumb-card .doc-thumb-paper,
+    .doc-thumb-card img {
+      box-shadow:
+        0 2px 4px rgba(0, 0, 0, 0.48),
+        0 10px 22px rgba(0, 0, 0, 0.54) !important;
+    }
+    .sticky-card {
+      box-shadow:
+        0 3px 6px rgba(0, 0, 0, 0.42),
+        0 14px 24px rgba(0, 0, 0, 0.46) !important;
+    }
+    .board-item:hover {
+      z-index: 20;
+    }
+    .board-item.dragging {
+      z-index: 40 !important;
+      filter: drop-shadow(0 24px 28px rgba(0, 0, 0, 0.72));
+    }
+
+    /* Đinh ghim 3D phản sáng nhẹ & dây đỏ có bóng đổ xuống mặt bần */
+    .pin-head {
+      box-shadow:
+        0 4px 7px rgba(0, 0, 0, 0.68),
+        inset 0 2px 3px rgba(255, 225, 225, 0.55),
+        inset 0 -2px 3px rgba(72, 6, 6, 0.75) !important;
+    }
+    #board-svg {
+      filter: drop-shadow(0 5px 4px rgba(0, 0, 0, 0.58));
+    }
+
+    /* Khay hồ sơ niêm phong & Thanh công cụ nổi có độ sâu */
+    .sealed-panel {
+      background: linear-gradient(180deg, rgba(24, 21, 18, 0.96) 0%, rgba(14, 13, 12, 0.98) 100%) !important;
+      border-color: rgba(184, 150, 80, 0.28) !important;
+      box-shadow: var(--noir-shadow-lg), var(--noir-rim-warm) !important;
+    }
+    .sealed-pack {
+      box-shadow: var(--noir-shadow-sm), var(--noir-rim-warm) !important;
+    }
+    .bottom-left-bar .zoom-dock,
+    .btn-wire-mode,
+    .btn-sticky-mini {
+      box-shadow: var(--noir-shadow-md), var(--noir-rim-warm) !important;
+    }
+    .bottom-center-cta {
+      background: linear-gradient(180deg, #BA2525 0%, #8E1616 100%) !important;
+      box-shadow:
+        0 10px 28px rgba(0, 0, 0, 0.72),
+        0 0 24px rgba(168, 28, 28, 0.34),
+        inset 0 1px 0 rgba(255, 200, 200, 0.28) !important;
+    }
+    .bottom-center-cta:hover {
+      box-shadow:
+        0 14px 34px rgba(0, 0, 0, 0.8),
+        0 0 32px rgba(212, 42, 42, 0.48),
+        inset 0 1px 0 rgba(255, 220, 220, 0.38) !important;
+    }
+
+    /* 5. Phòng Thẩm Vấn (Chặng 1, Chặng 2 & Khép Án): Đèn trần lạnh + chiều sâu thẻ chọn */
+    #screen-interrogate {
+      background-color: #0B0A0A !important;
+      background-image:
+        radial-gradient(ellipse 68% 48% at 50% -6%, rgba(186, 204, 224, 0.13) 0%, rgba(164, 124, 72, 0.05) 40%, transparent 72%),
+        radial-gradient(ellipse 92% 86% at 50% 50%, transparent 42%, rgba(3, 3, 3, 0.84) 100%),
+        linear-gradient(rgba(255, 255, 255, 0.011) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.011) 1px, transparent 1px) !important;
+      background-size: 100% 100%, 100% 100%, 36px 36px, 36px 36px !important;
+    }
+    .choice-btn,
+    .choice-card,
+    .suspect-card,
+    .dual-role-slot {
+      box-shadow: var(--noir-shadow-md), var(--noir-rim-warm) !important;
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, border-color 0.2s ease !important;
+    }
+    .choice-btn:hover,
+    .choice-card:hover,
+    .suspect-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.72), 0 0 18px rgba(184, 150, 80, 0.12), var(--noir-rim-brass) !important;
+    }
+    .choice-btn.selected,
+    .choice-card.selected,
+    .suspect-card.selected {
+      box-shadow:
+        0 14px 34px rgba(0, 0, 0, 0.78),
+        0 0 24px rgba(184, 150, 80, 0.22),
+        var(--noir-rim-brass) !important;
+    }
+
+    /* 6. Modal Đọc Tài Liệu, Lý Lịch & Ngăn kéo Sổ Tay: Nền mờ sâu & khay soi hồ sơ */
+    .modal-overlay {
+      background: rgba(5, 4, 4, 0.84) !important;
+      backdrop-filter: blur(7px) !important;
+      -webkit-backdrop-filter: blur(7px) !important;
+    }
+    .modal-box {
+      background: linear-gradient(180deg, #191715 0%, #11100F 100%) !important;
+      border: 1px solid rgba(184, 150, 80, 0.28) !important;
+      box-shadow: var(--noir-shadow-lg), var(--noir-rim-brass) !important;
+    }
+    .img-doc-stage {
+      background:
+        radial-gradient(ellipse 74% 62% at 50% 42%, rgba(255, 226, 174, 0.05) 0%, rgba(10, 9, 8, 0.98) 76%) !important;
+      box-shadow: inset 0 0 42px rgba(0, 0, 0, 0.78) !important;
+    }
+    .img-doc-stage img {
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.82), 0 2px 8px rgba(0, 0, 0, 0.65) !important;
+    }
+    .drawer-backdrop {
+      background: rgba(4, 4, 4, 0.76) !important;
+      backdrop-filter: blur(5px) !important;
+      -webkit-backdrop-filter: blur(5px) !important;
+    }
+    .notebook-drawer {
+      box-shadow: -18px 0 48px rgba(0, 0, 0, 0.85), inset 1px 0 0 rgba(184, 150, 80, 0.22) !important;
+    }
+
+    /* 7. Chiều sâu cho Mobile Case Deck & Thanh điều hướng dưới đáy */
+    @media (max-width: 768px) {
+      #screen-board.mobile-deck-active .mobile-case-deck {
+        background:
+          radial-gradient(ellipse 85% 36% at 50% 0%, rgba(212, 166, 90, 0.12) 0%, rgba(14, 13, 12, 0.98) 54%, #0B0A09 100%) !important;
+        box-shadow: inset 0 16px 28px -12px rgba(0, 0, 0, 0.75);
+      }
+      .mob-doc-card,
+      .mob-char-card,
+      .mob-sealed-card {
+        box-shadow: var(--noir-shadow-sm), var(--noir-rim-warm) !important;
+      }
+      .mobile-bottom-nav {
+        background: linear-gradient(180deg, rgba(20, 18, 16, 0.98) 0%, rgba(11, 10, 9, 0.99) 100%) !important;
+        box-shadow: 0 -12px 30px rgba(0, 0, 0, 0.78), inset 0 1px 0 rgba(212, 174, 102, 0.2) !important;
+      }
+    }
+
   </style>
 </head>
 <body>
@@ -4377,9 +5465,34 @@
 
       <button class="bottom-center-cta" id="btn-main-cta">GỬI KẾT QUẢ</button>
 
+      <!-- Giao diện Mobile Case Deck (mặc định trên điện thoại <= 768px) -->
+      <div class="mobile-case-deck" id="mobile-case-deck" aria-label="Hồ sơ điều tra trên di động"></div>
+
       <!-- Thanh Đối Chất Trực Tiếp Chặng 3 -->
       <div class="confront-dock hidden" id="confront-dock"></div>
     </div>
+
+    <!-- Thanh điều hướng ngón cái Mobile (4 tab) -->
+    <nav class="mobile-bottom-nav" id="mobile-bottom-nav" aria-label="Điều hướng di động">
+      <button type="button" class="mob-nav-btn active" data-mob-tab="docs" id="mob-tab-docs">
+        <span class="mob-nav-ico">📁</span>
+        <span>Hồ sơ</span>
+        <span class="mob-nav-badge hidden" id="mob-badge-docs">0</span>
+      </button>
+      <button type="button" class="mob-nav-btn" data-mob-tab="chars" id="mob-tab-chars">
+        <span class="mob-nav-ico">👤</span>
+        <span>Nhân vật</span>
+      </button>
+      <button type="button" class="mob-nav-btn" data-mob-tab="notebook" id="mob-tab-notebook">
+        <span class="mob-nav-ico">📓</span>
+        <span>Sổ tay</span>
+        <span class="mob-nav-badge muted hidden" id="mob-badge-nb">0</span>
+      </button>
+      <button type="button" class="mob-nav-btn" data-mob-tab="board" id="mob-tab-board">
+        <span class="mob-nav-ico">📌</span>
+        <span>Bảng bần</span>
+      </button>
+    </nav>
   </section>
 
   <!-- =========================================================================
@@ -5870,6 +6983,9 @@
     let feedbackBox = null;
     let confrontPlacedDocId = null;
     let confrontWarnText = "";
+    let confrontReaction = null;
+    let confrontTransitioning = false;
+    let mobileDeckTab = "docs";
     let isScanning = false;
     let activeDualRoleSlot = "mastermind";
     let lastConfrontSuspectId = null;
@@ -5922,6 +7038,9 @@
       feedbackBox = null;
       confrontPlacedDocId = null;
       confrontWarnText = "";
+      confrontReaction = null;
+      confrontTransitioning = false;
+      mobileDeckTab = "docs";
       activeModalDocId = null;
       splitRightDocId = null;
       splitViewActive = false;
@@ -7659,6 +8778,8 @@
 
         el.addEventListener("pointerdown", (e) => {
           if (e.target.closest(".pin-head") || e.target.tagName === "TEXTAREA" || e.target.closest("[data-del-sticky]")) return;
+          // Trên màn hình cảm ứng (khi không bật Nối dây và không phải giấy nhớ), nhường cử chỉ kéo 1 ngón cho Bảng bần để trượt mượt 60fps
+          if (e.pointerType === "touch" && !wireModeActive && !linkingFromId && itemType !== "sticky") return;
           e.stopPropagation();
           if (linkingFromId) {
             if (linkingFromId !== itemId) {
@@ -7799,7 +8920,7 @@
     }
 
     function renderBoard() {
-      applyWorldTransform(); renderBoardItems(); renderStrings(); renderSealedPanel(); renderConfrontDock(); syncHeaderAndBadges();
+      applyWorldTransform(); renderBoardItems(); renderStrings(); renderSealedPanel(); renderConfrontDock(); syncHeaderAndBadges(); renderMobileCaseDeck();
     }
 
     /* =========================================================================
@@ -7814,16 +8935,274 @@
       renderConfrontDock();
     }
 
+
+    function getConfrontPsychState(turn, turnIdx, activeTarget) {
+      const turns = CASE_DATA.confrontTurns || [];
+      let localIdx = turnIdx;
+      let localTotal = Math.max(1, turns.length);
+      if (turn && turn.suspectId) {
+        const sameTurns = turns.map((t, i) => ({ t, i })).filter(x => x.t.suspectId === turn.suspectId);
+        localTotal = Math.max(1, sameTurns.length);
+        localIdx = Math.max(0, sameTurns.findIndex(x => x.i === turnIdx));
+      }
+      let pct = localTotal === 1
+        ? 25
+        : Math.round(100 - (localIdx / localTotal) * 82);
+      if (confrontReaction && confrontReaction.type === "shaken") {
+        pct = Math.max(8, pct - 26);
+      }
+      if (pct >= 78) return { pct, label: "TỰ TIN · BÌNH TĨNH", cls: "psych-calm", color: "#6FD195" };
+      if (pct >= 52) return { pct, label: "LÚNG TÚNG · LỘ SƠ HỞ", cls: "psych-uneasy", color: "#D8A64E" };
+      if (pct >= 28) return { pct, label: "CĂNG THẲNG · BỊ DỒN ÉP", cls: "psych-tense", color: "#E06D43" };
+      return { pct, label: "HOẢNG LOẠN · VỠ TRẬN", cls: "psych-broken", color: "#E84A4A" };
+    }
+
+    function getSuspectReaction(activeTarget, isCorrect, turnIdx) {
+      const key = `${activeCaseId}:${(activeTarget && activeTarget.id) || "default"}`;
+      const bank = {
+        "case-01:minh": {
+          smug: [
+            "Tờ giấy đó thì liên quan gì đến việc tôi ở sảnh tầng 1? Đừng lãng phí thời gian của tôi.",
+            "Cán bộ đưa nhầm hồ sơ rồi đấy. Chừng đó không chứng minh được tôi lên phòng 402 đâu."
+          ],
+          shaken: [
+            "Khoan đã... không thể nào! Sao các anh lại lấy được bản ghi đó?!",
+            "Tôi... tôi chỉ định nói chuyện với ông ấy thôi... Đừng dồn tôi nữa!"
+          ]
+        },
+        "case-02:thai": {
+          smug: [
+            "Chứng cứ gì lạ vậy? Nó chẳng hề phủ nhận việc tôi đã rời khỏi tầng 12 sớm cả.",
+            "Anh cứ việc kiểm tra, tài liệu đó không nói lên điều gì về tôi hết."
+          ],
+          shaken: [
+            "Chờ đã... sao dữ liệu hệ thống lại lưu lại mốc giờ đó?!",
+            "Không... đó chỉ là lỗi kỹ thuật! Tôi không hề cố ý làm vậy!"
+          ]
+        },
+        "case-03:ngoc": {
+          smug: [
+            "Chứng từ đó thì sao chứ? Tôi làm việc theo đúng quy trình, đừng gán tội vô căn cứ.",
+            "Thượng úy định dùng thứ đó để buộc tội tôi sao? Quá khiên cưỡng rồi đấy."
+          ],
+          shaken: [
+            "Làm sao các anh... Tôi đã xóa sạch dấu vết giao dịch đó rồi mà!",
+            "Đủ rồi! Đừng đọc thêm nữa... tôi không thể chịu nổi nữa!"
+          ]
+        },
+        "case-04:bao": {
+          smug: [
+            "Mấy dòng đó chẳng chứng minh được tôi có mặt ở hiện trường đâu, cán bộ đừng đoán mò.",
+            "Tôi đã khai rất rõ ràng rồi, tài liệu anh đưa ra hoàn toàn không khớp!"
+          ],
+          shaken: [
+            "Cái gì?! Không thể nào có bản đối chiếu đó được...",
+            "Thôi... đừng chiếu đèn vào mặt tôi nữa! Tôi nhận... mọi chuyện là do tôi!"
+          ]
+        },
+        "case-05:tuan": {
+          smug: [
+            "Mấy giấy tờ đó không chứng minh được tôi nói dối đâu! Tôi chỉ đi giao hàng bình thường thôi.",
+            "Cán bộ đừng hù dọa tôi bằng mấy tài liệu không liên quan đó!"
+          ],
+          shaken: [
+            "Trời ơi... tôi... tôi chỉ làm theo lời chị Linh thôi! Đừng đổ hết lên đầu tôi!",
+            "Được rồi, tôi khai hết! Tôi chỉ mua xi măng và phụ đổ bê tông, người ra tay là chị ấy!"
+          ]
+        },
+        "case-05:linh": {
+          smug: [
+            "Anh đưa tờ giấy đó ra làm gì? Nó chẳng dính dáng gì đến lời khai của tôi cả.",
+            "Đừng lấy lời thằng Tuấn ra ép tôi. Tài liệu anh vừa chọn hoàn toàn vô nghĩa!"
+          ],
+          shaken: [
+            "Không... khoan đã! Sao log trạm thu phí đêm đó vẫn còn?!",
+            "Im đi! Đừng đọc con số đó nữa... hắn xứng đáng bị như vậy!"
+          ]
+        },
+        "case-06:ha": {
+          smug: [
+            "Tài liệu đó thì chứng minh được gì chứ? Tôi là vợ nạn nhân, xin đừng gán ghép vô căn cứ!",
+            "Cán bộ đang mất phương hướng rồi đấy. Thứ đó chẳng bác bỏ được lời tôi vừa nói."
+          ],
+          shaken: [
+            "Không... khoan đã! Tờ giấy đó... sao các anh lại tìm ra được chi tiết đó?!",
+            "Tôi... tôi không cố ý hại thêm hai người kia! Đừng nhìn tôi như vậy nữa!"
+          ]
+        }
+      };
+      const entry = bank[key] || {
+        smug: [
+          "Tài liệu đó chẳng liên quan gì đến lời khai của tôi cả. Đừng suy diễn vô căn cứ!",
+          "Cán bộ chọn nhầm chứng cứ rồi. Thứ đó không thể bác bỏ điều tôi vừa nói."
+        ],
+        shaken: [
+          "Khoan đã... không thể nào! Sao các anh lại có chứng cứ đó?!",
+          "Tôi... tôi không còn gì để chối cãi nữa..."
+        ]
+      };
+      const arr = isCorrect ? entry.shaken : entry.smug;
+      return arr[turnIdx % arr.length];
+    }
+
+    function renderMobileCaseDeck() {
+      const deck = document.getElementById("mobile-case-deck");
+      const boardSec = document.getElementById("screen-board");
+      if (!deck || !boardSec) return;
+
+      const isMobile = window.innerWidth <= 768;
+      const showDeck = isMobile && (mobileDeckTab === "docs" || mobileDeckTab === "chars");
+      boardSec.classList.toggle("mobile-deck-active", showDeck);
+
+      // Update bottom nav active state & badges
+      document.querySelectorAll(".mob-nav-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.mobTab === mobileDeckTab);
+      });
+
+      const unopenedPacks = getUnlockedPacks().filter(p => !state.openedPacks.includes(p.id));
+      const openedDocIds = getOpenedDocIds();
+      const unreadCount = openedDocIds.filter(id => !state.readDocs.includes(id)).length;
+      const docsBadge = document.getElementById("mob-badge-docs");
+      if (docsBadge) {
+        const totalPending = unopenedPacks.length + unreadCount;
+        docsBadge.textContent = totalPending;
+        docsBadge.classList.toggle("hidden", totalPending <= 0);
+      }
+      const nbBadge = document.getElementById("mob-badge-nb");
+      if (nbBadge) {
+        nbBadge.textContent = state.notebook.length;
+        nbBadge.classList.toggle("hidden", state.notebook.length <= 0);
+      }
+
+      if (!showDeck) return;
+
+      if (mobileDeckTab === "docs") {
+        let out = "";
+        if (unopenedPacks.length > 0) {
+          out += `<div class="mob-section-hdr"><span>Tập hồ sơ niêm phong (${unopenedPacks.length})</span><span>Chạm để mở</span></div>`;
+          out += unopenedPacks.map(pack => `
+            <button type="button" class="mob-sealed-card" data-mob-unseal="${pack.id}">
+              <div>
+                <div class="mob-sealed-title">${pack.title}</div>
+                <div class="mob-sealed-sub">${pack.subtitle || `${pack.docs.length} tài liệu bên trong`}</div>
+              </div>
+              <span class="mob-sealed-cta">XÉ NIÊM PHONG</span>
+            </button>
+          `).join("");
+        }
+
+        const openedDocs = openedDocIds
+          .map(id => CASE_DATA.documents.find(d => d.id === id))
+          .filter(Boolean);
+
+        if (openedDocs.length === 0) {
+          out += `<div style="text-align:center; padding:26px 14px; color:var(--text-dim); font-size:13px;">Chạm vào tập hồ sơ niêm phong ở trên để bắt đầu điều tra.</div>`;
+        } else {
+          const waves = [...new Set(openedDocs.map(d => d.wave || 1))].sort((a, b) => a - b);
+          waves.forEach(w => {
+            const group = openedDocs.filter(d => (d.wave || 1) === w);
+            out += `<div class="mob-section-hdr"><span>Tài liệu Đợt ${w} (${group.length})</span><span>${group.filter(d => state.readDocs.includes(d.id)).length}/${group.length} đã xem</span></div>`;
+            out += group.map(doc => {
+              const isRead = state.readDocs.includes(doc.id);
+              const pageInfo = Array.isArray(doc.pages) && doc.pages.length > 1 ? ` · ${doc.pages.length} trang` : "";
+              return `
+                <button type="button" class="mob-doc-card ${isRead ? "" : "unread"}" data-mob-doc="${doc.id}">
+                  <div>
+                    <div class="mob-doc-title">${doc.title}</div>
+                    <div class="mob-doc-meta">${doc.typeLabel || doc.category || "Hồ sơ điều tra"}${pageInfo}</div>
+                  </div>
+                  <span class="mob-doc-status ${isRead ? "read" : "unread"}">${isRead ? "ĐÃ XEM" : "MỚI"}</span>
+                </button>`;
+            }).join("");
+          });
+        }
+        deck.innerHTML = out;
+
+        deck.querySelectorAll("[data-mob-unseal]").forEach(btn => {
+          btn.addEventListener("click", () => {
+            const packId = btn.dataset.mobUnseal;
+            const pack = CASE_DATA.packs.find(p => p.id === packId);
+            if (!pack || state.openedPacks.includes(packId)) return;
+            AudioEngine.playSealBreak();
+            state.openedPacks.push(packId);
+            saveState();
+            renderBoard();
+            showToast(`Đã mở ${pack.title} (${pack.docs.length} tài liệu mới)!`);
+          });
+        });
+
+        deck.querySelectorAll("[data-mob-doc]").forEach(btn => {
+          btn.addEventListener("click", () => openDocModal(btn.dataset.mobDoc));
+        });
+      } else if (mobileDeckTab === "chars") {
+        const chars = CASE_DATA.boardCharacters || [];
+        const renderCard = (c, isVic) => `
+          <button type="button" class="mob-char-card ${isVic ? "victim-card" : ""}" data-mob-char="${c.id}">
+            <div class="mob-char-avatar">${renderAvatarHTML(c)}</div>
+            <div>
+              <div class="mob-char-name">${c.name}${c.age ? ` (${c.age})` : ""}</div>
+              <div class="mob-char-role">${c.role || (isVic ? "NẠN NHÂN" : "NGHI PHẠM")}</div>
+              <div class="mob-char-sub">${c.sub || c.occupation || ""}</div>
+            </div>
+          </button>`;
+
+        let out = "";
+        if (CASE_DATA.multiVictim) {
+          const victims = chars.filter(c => c.isVictim);
+          const others = chars.filter(c => !c.isVictim);
+          out += `<div class="mob-section-hdr victim-hdr"><span>Nạn nhân (${victims.length})</span><span>Chạm xem lý lịch</span></div>`;
+          out += victims.map(c => renderCard(c, true)).join("");
+          out += `<div class="mob-section-hdr"><span>Nghi phạm &amp; Liên quan (${others.length})</span><span>${others.length} hồ sơ</span></div>`;
+          out += others.map(c => renderCard(c, false)).join("");
+        } else {
+          out += `<div class="mob-section-hdr"><span>Hồ sơ nhân vật (${chars.length})</span><span>Chạm xem chi tiết</span></div>`;
+          out += chars.map(c => renderCard(c, !!c.isVictim)).join("");
+        }
+        deck.innerHTML = out;
+        deck.querySelectorAll("[data-mob-char]").forEach(btn => {
+          btn.addEventListener("click", () => openCharModal(btn.dataset.mobChar));
+        });
+      }
+    }
+
+    function initMobileBottomNav() {
+      const nav = document.getElementById("mobile-bottom-nav");
+      if (!nav || nav.dataset.bound) return;
+      nav.dataset.bound = "1";
+      nav.querySelectorAll(".mob-nav-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const tab = btn.dataset.mobTab;
+          AudioEngine.playFilterClick();
+          if (tab === "notebook") {
+            openNotebook();
+            return;
+          }
+          mobileDeckTab = tab;
+          renderMobileCaseDeck();
+          if (tab === "board") {
+            applyWorldTransform();
+          }
+        });
+      });
+      window.addEventListener("resize", () => {
+        renderMobileCaseDeck();
+      });
+    }
+
     function renderConfrontDock() {
       const dock = document.getElementById("confront-dock");
       const bottomLeft = document.getElementById("bottom-left-bar");
       const world = document.getElementById("corkboard-world");
 
       bottomLeft.style.display = "";
+      const boardSec = document.getElementById("screen-board");
       if (state.currentStage !== 3 || !state.confrontOpen || state.caseClosed) {
-        dock.classList.add("hidden"); bottomLeft.style.bottom = "16px"; world.style.paddingBottom = "0px"; return;
+        dock.classList.add("hidden");
+        if (boardSec) boardSec.classList.remove("stage3-dock-open");
+        bottomLeft.style.bottom = "16px"; world.style.paddingBottom = "0px"; return;
       }
       dock.classList.remove("hidden");
+      if (boardSec) boardSec.classList.toggle("stage3-dock-open", !state.confrontCollapsed);
 
       const turn = CASE_DATA.confrontTurns[state.confrontIndex];
       const activeTarget = (() => {
@@ -7883,14 +9262,19 @@
       const hintUsedForTurn = state.usedHintIds.includes(turn.id);
       const hintsLeft = Math.max(0, 3 - state.hintsUsedCount);
 
+      const psych = getConfrontPsychState(turn, state.confrontIndex, activeTarget);
+      const polaroidAnimCls = confrontReaction
+        ? (confrontReaction.type === "shaken" ? "suspect-shaken-anim" : "suspect-smug-anim")
+        : "";
+
       dock.innerHTML = `
         <div class="confront-dock-top-right">
-          <button class="btn-dock-collapse" id="btn-dock-hint" ${hintUsedForTurn || hintsLeft <= 0 ? "disabled" : ""}>Manh mối (-100đ · ${hintsLeft}/3)</button>
+          <button class="btn-dock-collapse" id="btn-dock-hint" ${hintUsedForTurn || hintsLeft <= 0 || confrontTransitioning ? "disabled" : ""}>Manh mối (-100đ · ${hintsLeft}/3)</button>
           <button class="btn-dock-collapse" id="btn-toggle-dock">Thu gọn ⌄</button>
         </div>
 
         <div class="confront-main-row ${suspectChanged ? "suspect-switched" : ""}">
-          <div class="dock-polaroid">
+          <div class="dock-polaroid ${polaroidAnimCls}">
             ${PAPERCLIP_SVG}
             <div class="dock-polaroid-photo">${renderAvatarHTML(activeTarget)}</div>
             <div class="dock-polaroid-tag">${activeTarget.name}<span>${activeTarget.roleLine}</span></div>
@@ -7901,26 +9285,38 @@
               <span>ĐỐI CHẤT ${activeTarget.headerTag} · LỜI KHAI ${state.confrontIndex + 1}/${CASE_DATA.confrontTurns.length}</span>
               <div class="turn-dashes">${CASE_DATA.confrontTurns.map((_, i) => `<span class="turn-dash ${i < state.confrontIndex ? "done" : (i === state.confrontIndex ? "active" : "")}"></span>`).join("")}</div>
             </div>
+            <div class="dock-psych-wrap" title="Tuyến phòng thủ tâm lý của nghi phạm">
+              <span class="dock-psych-badge ${psych.cls}">${psych.label}</span>
+              <div class="dock-psych-meter"><div class="dock-psych-fill" style="width:${psych.pct}%; background:${psych.color};"></div></div>
+              <span class="dock-psych-pct">PHÒNG THỦ ${psych.pct}%</span>
+            </div>
             ${activeTarget.isSplitSuspect ? `<div class="dock-role-pill ${rolePillCls}">${activeTarget.headerTag}${activeTarget.age ? ` (${activeTarget.age})` : ""}</div>` : ""}
             <span class="dock-badge-refute">CẦN BÁC BỎ</span>
             <div class="dock-quote">${turn.quote}</div>
             <div class="dock-quote-src">${turn.source}</div>
+            ${confrontReaction ? `
+              <div class="dock-reaction-bubble ${confrontReaction.type}">
+                <div>
+                  <div class="dock-reaction-speaker">${confrontReaction.speaker} · ${confrontReaction.type === "shaken" ? "HOẢNG HỐT" : "PHẢN BÁC"}</div>
+                  <div>"${confrontReaction.text}"</div>
+                </div>
+              </div>
+            ` : ""}
           </div>
 
           <div class="dock-arrow-col"><span>BỊ BÁC BỎ<br/>BỞI</span><div class="dock-arrow-line"></div></div>
 
           <div class="dock-dropzone ${placedDoc ? "has-doc" : ""}" id="dock-dropzone" title="Kéo tài liệu từ bảng vào đây hoặc bấm để chọn nhanh">
             ${placedDoc ? `
-              <div style="font-family:var(--font-mono); font-size:11px; color:var(--brass); font-weight:700;">${placedDoc.id}</div>
               <div class="dock-dropzone-title" style="font-size:13px; margin:3px 0;">${placedDoc.title}</div>
               <div class="dock-dropzone-sub" style="color:${isUnreadPlaced ? "#F08A8A" : "#6FD195"};">${isUnreadPlaced ? "⚠ Chưa mở đọc" : "✓ Sẵn sàng bác bỏ (bấm để đổi)"}</div>
             ` : `
-              <div class="dock-dropzone-title">CHỨNG CỨ BÁC BỎ</div>
-              <div class="dock-dropzone-sub">Kéo tài liệu từ bảng vào đây<br/>hoặc bấm để chọn nhanh</div>
+              <div class="dock-dropzone-title">CHỌN CHỨNG CỨ BÁC BỎ</div>
+              <div class="dock-dropzone-sub">${window.innerWidth <= 768 ? "Chạm vào đây để chọn tài liệu đã mở" : "Kéo tài liệu từ bảng vào đây<br/>hoặc bấm để chọn nhanh"}</div>
             `}
           </div>
 
-          <button class="btn-refute-seal ${canSubmit ? "ready" : ""}" id="btn-refute-seal" ${!canSubmit ? "disabled" : ""}>BÁC<br/>BỎ</button>
+          <button class="btn-refute-seal ${canSubmit && !confrontTransitioning ? "ready" : ""}" id="btn-refute-seal" ${(!canSubmit || confrontTransitioning) ? "disabled" : ""}>BÁC<br/>BỎ</button>
         </div>
 
         ${(confrontWarnText || hintUsedForTurn) ? `
@@ -7931,13 +9327,13 @@
         ` : ""}`;
 
       document.getElementById("btn-toggle-dock").addEventListener("click", () => { state.confrontCollapsed = true; saveState(); renderConfrontDock(); });
-      document.getElementById("dock-dropzone").addEventListener("click", openEvidencePickerModal);
+      document.getElementById("dock-dropzone").addEventListener("click", () => { if (!confrontTransitioning) openEvidencePickerModal(); });
       const quickRead = document.getElementById("btn-quick-read-placed");
       if (quickRead && placedDoc) quickRead.addEventListener("click", () => openDocModal(placedDoc.id));
 
       const dockHintBtn = document.getElementById("btn-dock-hint");
       if (dockHintBtn) dockHintBtn.addEventListener("click", () => {
-        if (hintUsedForTurn || hintsLeft <= 0) return;
+        if (hintUsedForTurn || hintsLeft <= 0 || confrontTransitioning) return;
         state.usedHintIds.push(turn.id); state.hintsUsedCount += 1;
         applyScorePenalty(100, "hints");
         if (state.score <= 0) { triggerGameOver(); return; }
@@ -7946,7 +9342,7 @@
       });
 
       document.getElementById("btn-refute-seal").addEventListener("click", () => {
-        if (!canSubmit) return;
+        if (!canSubmit || confrontTransitioning) return;
         const isCorrect = turn.validDocs.includes(placedDoc.id);
         if (!isCorrect) applyScorePenalty(100, "wrongAnswer");
 
@@ -7955,18 +9351,39 @@
           isCorrect, penalty: 100,
           onDone: () => {
             if (isCorrect) {
-              confrontPlacedDocId = null; confrontWarnText = "";
-              if (state.confrontIndex < CASE_DATA.confrontTurns.length - 1) {
-                state.confrontIndex += 1; saveState(); renderConfrontDock();
-                showToast(`Đã bác bỏ thành công lời khai ${state.confrontIndex}/${CASE_DATA.confrontTurns.length}!`);
-              } else {
-                state.stageCompleted[3] = true; state.confrontOpen = false; saveState();
-                showScreen("screen-interrogate");
-                renderVerdictScreen(document.getElementById("interrogate-content"));
-                syncHeaderAndBadges();
-              }
+              confrontTransitioning = true;
+              confrontWarnText = "";
+              confrontReaction = {
+                type: "shaken",
+                speaker: activeTarget.name,
+                text: getSuspectReaction(activeTarget, true, state.confrontIndex)
+              };
+              renderConfrontDock();
+              dock.classList.remove("interrogation-flash");
+              void dock.offsetWidth;
+              dock.classList.add("interrogation-flash");
+
+              setTimeout(() => {
+                confrontTransitioning = false;
+                confrontPlacedDocId = null;
+                confrontReaction = null;
+                if (state.confrontIndex < CASE_DATA.confrontTurns.length - 1) {
+                  state.confrontIndex += 1; saveState(); renderConfrontDock();
+                  showToast(`Đã phá vỡ lời khai ${state.confrontIndex}/${CASE_DATA.confrontTurns.length}!`);
+                } else {
+                  state.stageCompleted[3] = true; state.confrontOpen = false; saveState();
+                  showScreen("screen-interrogate");
+                  renderVerdictScreen(document.getElementById("interrogate-content"));
+                  syncHeaderAndBadges();
+                }
+              }, 1650);
             } else {
-              confrontWarnText = `Tài liệu ${placedDoc.id} không bác bỏ trực tiếp lời khai này (-100 điểm). Hãy chọn chứng cứ khác.`;
+              confrontReaction = {
+                type: "smug",
+                speaker: activeTarget.name,
+                text: getSuspectReaction(activeTarget, false, state.confrontIndex)
+              };
+              confrontWarnText = `Tài liệu "${placedDoc.title}" chưa đủ để bác bỏ trực tiếp lời khai này (-100 điểm). Hãy chọn chứng cứ khác.`;
               renderConfrontDock();
             }
           }
@@ -8864,16 +10281,19 @@
       if (pinNoteBtn) {
         pinNoteBtn.addEventListener("click", () => {
           AudioEngine.playNotePin();
-          const srcInput = document.getElementById("nb-input-source");
-          const txtInput = document.getElementById("nb-input-text");
-          if (srcInput) srcInput.value = docId;
-          if (txtInput) {
-            const prefix = pages.length > 1 ? `Trang ${st.pageIdx + 1}/${pages.length}: ` : "";
-            txtInput.value = prefix;
+          const inp = document.getElementById("notebook-new-input");
+          const pageSuffix = pages.length > 1 ? ` (Trang ${st.pageIdx + 1}/${pages.length})` : "";
+          if (inp) {
+            inp.value = `[${docId}]${pageSuffix}: `;
           }
           openNotebook();
-          if (txtInput) { txtInput.focus(); txtInput.setSelectionRange(txtInput.value.length, txtInput.value.length); }
-          showToast(`Đã điền sẵn [${docId}] ${pages.length > 1 ? `Trang ${st.pageIdx + 1}` : ""} vào Sổ tay!`);
+          if (inp) {
+            setTimeout(() => {
+              inp.focus();
+              inp.setSelectionRange(inp.value.length, inp.value.length);
+            }, 120);
+          }
+          showToast(`Đã điền sẵn [${docId}]${pageSuffix} vào Sổ tay!`);
         });
       }
 
@@ -9084,8 +10504,35 @@
         }
       });
 
-      // Kéo chuột tự do 360° không bị giới hạn khung khi phóng to
+      // Hỗ trợ chụm/mở 2 ngón tay (Pinch-to-Zoom) trên màn hình cảm ứng
+      let pinchStartDist = 0;
+      let pinchStartZoom = 1;
+      stage.addEventListener("touchstart", (e) => {
+        if (e.touches.length === 2) {
+          const dx = e.touches[0].clientX - e.touches[1].clientX;
+          const dy = e.touches[0].clientY - e.touches[1].clientY;
+          pinchStartDist = Math.hypot(dx, dy);
+          pinchStartZoom = st.zoom || 1;
+        }
+      }, { passive: true });
+      stage.addEventListener("touchmove", (e) => {
+        if (e.touches.length === 2 && pinchStartDist > 12) {
+          e.preventDefault();
+          const dx = e.touches[0].clientX - e.touches[1].clientX;
+          const dy = e.touches[0].clientY - e.touches[1].clientY;
+          const dist = Math.hypot(dx, dy);
+          const midX = (e.touches[0].clientX + e.touches[1].clientX) / 2;
+          const midY = (e.touches[0].clientY + e.touches[1].clientY) / 2;
+          applyImgZoom(pinchStartZoom * (dist / pinchStartDist), midX, midY);
+        }
+      }, { passive: false });
+      stage.addEventListener("touchend", (e) => {
+        if (e.touches.length < 2) pinchStartDist = 0;
+      }, { passive: true });
+
+      // Kéo chuột tự do 360° trên desktop (bỏ qua touch để giữ cuộn 1 ngón siêu mượt)
       stage.addEventListener("pointerdown", (e) => {
+        if (e.pointerType === "touch") return;
         if (window._imgMarkMode || st.zoom <= 1.02) return;
         if (e.button !== 0) return;
         e.preventDefault();
@@ -9608,8 +11055,29 @@
       });
     }
 
+    function openNotebook() {
+      renderNotebook();
+      const dr = document.getElementById("notebook-drawer");
+      const bd = document.getElementById("drawer-backdrop");
+      if (dr) dr.classList.add("open");
+      if (bd) bd.classList.remove("hidden");
+    }
+
+    function closeNotebook() {
+      const dr = document.getElementById("notebook-drawer");
+      const bd = document.getElementById("drawer-backdrop");
+      if (dr) dr.classList.remove("open");
+      if (bd) bd.classList.add("hidden");
+    }
+
     function renderNotebook() {
-      document.getElementById("hdr-nb-count").textContent = state.notebook.length;
+      const hdrCnt = document.getElementById("hdr-nb-count");
+      if (hdrCnt) hdrCnt.textContent = state.notebook.length;
+      const mobNb = document.getElementById("mob-badge-nb");
+      if (mobNb) {
+        mobNb.textContent = state.notebook.length;
+        mobNb.classList.toggle("hidden", state.notebook.length <= 0);
+      }
       document.getElementById("drawer-officer-label").textContent = `Thượng úy ${state.officerName} · ${CASE_DATA.badgeCode}`;
       const list = document.getElementById("notebook-list");
       const sampleHint = activeCaseId === "case-06" ? "[ST_S1], [ST_F2]" : (activeCaseId === "case-05" ? "[BT_S4], [BT_F1]" : (activeCaseId === "case-04" ? "[DN_S2], [DN_F2]" : (activeCaseId === "case-03" ? "[DL_S1], [DL_L1]" : (activeCaseId === "case-02" ? "[S2], [N5]" : "[HS-05]"))));
@@ -10015,16 +11483,7 @@
         showToast(`Đã đặt lại Hồ sơ ${CASE_DATA.caseNumber}. Điểm hồ sơ khôi phục về 1000.`);
       });
 
-      // Ngăn kéo Sổ tay
-      const openNotebook = () => {
-        renderNotebook();
-        document.getElementById("notebook-drawer").classList.add("open");
-        document.getElementById("drawer-backdrop").classList.remove("hidden");
-      };
-      const closeNotebook = () => {
-        document.getElementById("notebook-drawer").classList.remove("open");
-        document.getElementById("drawer-backdrop").classList.add("hidden");
-      };
+      // Ngăn kéo Sổ tay (dùng hàm toàn cục openNotebook/closeNotebook)
       document.getElementById("btn-open-notebook").addEventListener("click", openNotebook);
       document.getElementById("btn-close-notebook").addEventListener("click", closeNotebook);
       document.getElementById("drawer-backdrop").addEventListener("click", closeNotebook);
@@ -10048,39 +11507,157 @@
         document.getElementById("btn-expand-sealed").classList.add("hidden");
       });
 
-      // Pan & Cursor-Anchored Zoom trên Bảng Bần
+      // Pan & Cursor-Anchored Zoom trên Bảng Bần (tối ưu cảm ứng 60fps + quán tính + pinch neo tâm)
       const viewport = document.getElementById("corkboard-viewport");
-      // Hỗ trợ chụm 2 ngón (pinch-to-zoom) mượt trên điện thoại
+      let touchMode = "none"; // "pan" | "pinch" | "none"
+      let tStartX = 0, tStartY = 0, tLastX = 0, tLastY = 0, tLastTime = 0;
+      let tOrigPanX = 0, tOrigPanY = 0, tMoved = false;
+      let tTapItem = null;
+      let tVelX = 0, tVelY = 0, tMomentumRaf = 0;
       let pinchStartDist = 0, pinchStartZoom = 1;
+      let pinchWorldX = 0, pinchWorldY = 0;
+
+      function stopBoardMomentum() {
+        if (tMomentumRaf) {
+          cancelAnimationFrame(tMomentumRaf);
+          tMomentumRaf = 0;
+        }
+      }
+
+      function isTouchOnBoardUI(target) {
+        return !!(target && (
+          target.closest(".mobile-case-deck") ||
+          target.closest(".sealed-panel") ||
+          target.closest(".confront-dock") ||
+          target.closest(".bottom-left-bar") ||
+          target.closest(".bottom-center-cta") ||
+          target.closest(".sealed-panel-toggle") ||
+          target.closest(".string-mid-wrap") ||
+          target.closest(".pin-head") ||
+          target.closest("textarea") ||
+          target.closest("button")
+        ));
+      }
+
       viewport.addEventListener("touchstart", (e) => {
-        if (e.touches.length === 2) {
+        const boardSec = document.getElementById("screen-board");
+        if (boardSec && boardSec.classList.contains("mobile-deck-active")) return;
+        if (isTouchOnBoardUI(e.target)) return;
+        if (wireModeActive || linkingFromId) return;
+
+        stopBoardMomentum();
+        if (e.touches.length === 1) {
+          const t = e.touches[0];
+          const hitCard = e.target.closest(".board-item");
+          if (hitCard && hitCard.dataset.itemType === "sticky") return;
+          touchMode = "pan";
+          tStartX = tLastX = t.clientX;
+          tStartY = tLastY = t.clientY;
+          tLastTime = performance.now();
+          tOrigPanX = panX;
+          tOrigPanY = panY;
+          tMoved = false;
+          tVelX = 0; tVelY = 0;
+          tTapItem = hitCard ? { id: hitCard.dataset.itemId, type: hitCard.dataset.itemType } : null;
+        } else if (e.touches.length === 2) {
+          touchMode = "pinch";
+          tMoved = true;
+          tTapItem = null;
+          const r = viewport.getBoundingClientRect();
+          const midX = (e.touches[0].clientX + e.touches[1].clientX) / 2;
+          const midY = (e.touches[0].clientY + e.touches[1].clientY) / 2;
           pinchStartDist = Math.hypot(
             e.touches[0].clientX - e.touches[1].clientX,
             e.touches[0].clientY - e.touches[1].clientY
           );
           pinchStartZoom = zoom;
+          pinchWorldX = (midX - r.left - panX) / zoom;
+          pinchWorldY = (midY - r.top - panY) / zoom;
         }
       }, { passive: true });
+
       viewport.addEventListener("touchmove", (e) => {
-        if (e.touches.length === 2 && pinchStartDist > 10) {
+        if (touchMode === "none") return;
+        const boardSec = document.getElementById("screen-board");
+        if (boardSec && boardSec.classList.contains("mobile-deck-active")) { touchMode = "none"; return; }
+
+        if (touchMode === "pan" && e.touches.length === 1) {
           e.preventDefault();
+          const t = e.touches[0];
+          const dx = t.clientX - tStartX;
+          const dy = t.clientY - tStartY;
+          if (Math.hypot(dx, dy) > 8) tMoved = true;
+          const now = performance.now();
+          const dt = Math.max(8, now - tLastTime);
+          tVelX = ((t.clientX - tLastX) / dt) * 16;
+          tVelY = ((t.clientY - tLastY) / dt) * 16;
+          tLastX = t.clientX;
+          tLastY = t.clientY;
+          tLastTime = now;
+          panX = tOrigPanX + dx;
+          panY = tOrigPanY + dy;
+          applyWorldTransform();
+        } else if (touchMode === "pinch" && e.touches.length === 2 && pinchStartDist > 10) {
+          e.preventDefault();
+          const r = viewport.getBoundingClientRect();
           const dist = Math.hypot(
             e.touches[0].clientX - e.touches[1].clientX,
             e.touches[0].clientY - e.touches[1].clientY
           );
-          zoom = Math.min(1.8, Math.max(0.32, +(pinchStartZoom * (dist / pinchStartDist)).toFixed(3)));
+          const midX = (e.touches[0].clientX + e.touches[1].clientX) / 2;
+          const midY = (e.touches[0].clientY + e.touches[1].clientY) / 2;
+          zoom = Math.min(2.2, Math.max(0.32, +(pinchStartZoom * (dist / pinchStartDist)).toFixed(3)));
+          panX = (midX - r.left) - pinchWorldX * zoom;
+          panY = (midY - r.top) - pinchWorldY * zoom;
           applyWorldTransform();
         }
       }, { passive: false });
 
+      viewport.addEventListener("touchend", (e) => {
+        if (touchMode === "pan" && e.touches.length === 0) {
+          if (!tMoved && tTapItem) {
+            if (tTapItem.type === "doc") openDocModal(tTapItem.id);
+            else if (tTapItem.type === "char") openCharModal(tTapItem.id);
+          } else if (tMoved && (Math.abs(tVelX) > 1.2 || Math.abs(tVelY) > 1.2)) {
+            let vx = Math.max(-42, Math.min(42, tVelX));
+            let vy = Math.max(-42, Math.min(42, tVelY));
+            const glide = () => {
+              panX += vx;
+              panY += vy;
+              vx *= 0.90;
+              vy *= 0.90;
+              applyWorldTransform();
+              if (Math.abs(vx) > 0.35 || Math.abs(vy) > 0.35) {
+                tMomentumRaf = requestAnimationFrame(glide);
+              } else {
+                tMomentumRaf = 0;
+              }
+            };
+            tMomentumRaf = requestAnimationFrame(glide);
+          }
+          touchMode = "none";
+          tTapItem = null;
+        } else if (touchMode === "pinch" && e.touches.length < 2) {
+          touchMode = "none";
+          pinchStartDist = 0;
+        }
+      }, { passive: true });
+
+      viewport.addEventListener("touchcancel", () => {
+        touchMode = "none";
+        tTapItem = null;
+        stopBoardMomentum();
+      }, { passive: true });
+
       viewport.addEventListener("wheel", (e) => {
-        if (e.target.closest(".sealed-panel") || e.target.closest(".confront-dock")) return;
+        if (e.target.closest(".sealed-panel") || e.target.closest(".confront-dock") || e.target.closest(".mobile-case-deck")) return;
         e.preventDefault();
         zoomAroundPoint(e.deltaY < 0 ? 1.1 : 0.91, e.clientX, e.clientY);
       }, { passive: false });
 
       viewport.addEventListener("pointerdown", (e) => {
-        if (e.target.closest(".board-item") || e.target.closest(".sealed-panel") || e.target.closest(".confront-dock") || e.target.closest(".bottom-left-bar") || e.target.closest(".bottom-center-cta") || e.target.closest(".sealed-panel-toggle") || e.target.closest(".string-mid-wrap")) return;
+        if (e.pointerType === "touch") return;
+        if (e.target.closest(".board-item") || e.target.closest(".sealed-panel") || e.target.closest(".confront-dock") || e.target.closest(".bottom-left-bar") || e.target.closest(".bottom-center-cta") || e.target.closest(".sealed-panel-toggle") || e.target.closest(".string-mid-wrap") || e.target.closest(".mobile-case-deck")) return;
         if (linkingFromId) {
           clearLinkingState(); return;
         }
@@ -10094,9 +11671,11 @@
         function onUp() {
           window.removeEventListener("pointermove", onMove);
           window.removeEventListener("pointerup", onUp);
+          window.removeEventListener("pointercancel", onUp);
         }
         window.addEventListener("pointermove", onMove);
         window.addEventListener("pointerup", onUp);
+        window.addEventListener("pointercancel", onUp);
       });
 
       viewport.addEventListener("pointermove", (e) => {
@@ -10424,7 +12003,7 @@
       AudioEngine.playUiClick(true);
     }, true);
 
-    document.addEventListener("DOMContentLoaded", initApp);
+    document.addEventListener("DOMContentLoaded", () => { initApp(); initMobileBottomNav(); });
   </script>
 </body>
 </html>
